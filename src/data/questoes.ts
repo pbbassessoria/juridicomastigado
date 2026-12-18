@@ -16,6 +16,8 @@ export type Questao = {
   resumo: string;
   /** Dispositivos legais e súmulas citados. */
   fundamento: string[];
+  /** Áudio pré-gerado (mp3) da fala da capivara para o erro. Se faltar, usa a voz do aparelho. */
+  audioErro?: string;
 };
 
 /**

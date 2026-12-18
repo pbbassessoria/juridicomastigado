@@ -286,6 +286,7 @@ button:disabled {
 
 /* resultado */
 .resultado {
+  scroll-margin-top: 64px;
   margin-top: 20px;
   border-radius: var(--raio);
   padding: 16px;
@@ -542,4 +543,78 @@ button:disabled {
 .nota {
   color: var(--suave);
   font-size: 0.88rem;
+}
+
+/* capivara */
+.capivara {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 8px 0 12px;
+}
+
+.capivara-img {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid var(--linha);
+  background: var(--papel);
+}
+
+.capivara-img.falando {
+  animation: falar 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes falar {
+  from {
+    transform: translateY(0) rotate(-2deg);
+  }
+  to {
+    transform: translateY(-4px) rotate(2deg);
+  }
+}
+
+.balao {
+  position: relative;
+  flex: 1;
+  background: var(--cartao);
+  border: 2px solid var(--linha);
+  border-radius: 14px;
+  padding: 10px 12px;
+  font-size: 0.92rem;
+}
+
+.balao::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 18px;
+  width: 12px;
+  height: 12px;
+  background: var(--cartao);
+  border-left: 2px solid var(--linha);
+  border-bottom: 2px solid var(--linha);
+  transform: rotate(45deg);
+}
+
+.balao p {
+  margin: 0 0 6px;
+  font-weight: 600;
+}
+
+.ouvir {
+  border: 0;
+  background: var(--acento-suave);
+  color: var(--tinta);
+  border-radius: 99px;
+  padding: 5px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .capivara-img.falando {
+    animation: none;
+  }
 }

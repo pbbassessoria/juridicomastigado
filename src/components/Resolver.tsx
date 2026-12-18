@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { questoes, type Alternativa } from "../data/questoes";
+import { useEffect, useRef, useState } from "react";
+import { questoes, type Alternativa, type Questao } from "../data/questoes";
 
 type Confianca = "certeza" | "duvida" | "chute";
 
@@ -56,6 +56,40 @@ function leituraDaConfianca(acertou: boolean, c: Confianca): string {
   return "Errou no chute. Sem problema, ainda não é um tema que você domina.";
 }
 
+/** Troca abreviações por palavras, para a voz ler direito. */
+function paraFala(t: string): string {
+  return t
+    .replace(/\barts\./g, "artigos")
+    .replace(/\bart\./g, "artigo")
+    .replace(/p\. único/g, "parágrafo único")
+    .replace(/§/g, "parágrafo")
+    .replace(/\bCDC\b/g, "Código de Defesa do Consumidor")
+    .replace(/\bCF\b/g, "Constituição Federal")
+    .replace(/\bCP\b/g, "Código Penal")
+    .replace(/\bCC\b/g, "Código Civil")
+    .replace(/\bSTF\b/g, "S T F");
+}
+
+function aberturaDaCapivara(c: Confianca): string {
+  if (c === "certeza")
+    return "Eita, você tinha certeza, né? Esse é o erro que mais ensina. Respira que a gente mastiga isso juntos.";
+  if (c === "duvida")
+    return "Você desconfiou, e fez bem em desconfiar. Vamos mastigar isso com calma.";
+  return "Sem pressa. Chute errado também é aprendizado. Vamos mastigar isso.";
+}
+
+function roteiroDeFala(
+  q: Questao,
+  marcada: Alternativa,
+  certa: Alternativa,
+  c: Confianca,
+): string {
+  const explicacaoMarcada = marcada.explicacao.replace(/^Errada\.\s*/, "");
+  return paraFala(
+    `${aberturaDaCapivara(c)} Você marcou a ${marcada.letra}. ${explicacaoMarcada} A certa é a ${certa.letra}. ${q.resumo}`,
+  );
+}
+
 export default function Resolver() {
   const [idx, setIdx] = useState(0);
   const [riscadas, setRiscadas] = useState<string[]>([]);
@@ -70,6 +104,51 @@ export default function Resolver() {
     null,
   );
   const [fim, setFim] = useState(false);
+  const [vozAtiva, setVozAtiva] = useState(true);
+  const [falando, setFalando] = useState(false);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  function parar() {
+    if (typeof window === "undefined") return;
+    window.speechSynthesis?.cancel();
+    audioRef.current?.pause();
+    audioRef.current = null;
+    setFalando(false);
+  }
+
+  function falar(texto: string, audioUrl?: string) {
+    if (typeof window === "undefined") return;
+    parar();
+    if (audioUrl) {
+      const a = new Audio(audioUrl);
+      audioRef.current = a;
+      a.onplay = () => setFalando(true);
+      a.onended = a.onerror = a.onpause = () => setFalando(false);
+      a.play().catch(() => setFalando(false));
+      return;
+    }
+    if (!("speechSynthesis" in window)) return;
+    const u = new SpeechSynthesisUtterance(texto);
+    u.lang = "pt-BR";
+    u.rate = 0.96;
+    const voz = window.speechSynthesis
+      .getVoices()
+      .find((v) => v.lang.toLowerCase().replace("_", "-").startsWith("pt-br"));
+    if (voz) u.voice = voz;
+    u.onstart = () => setFalando(true);
+    u.onend = () => setFalando(false);
+    u.onerror = () => setFalando(false);
+    window.speechSynthesis.speak(u);
+  }
+
+  useEffect(() => () => parar(), []);
+
+  const resultadoRef = useRef<HTMLElement | null>(null);
+  useEffect(() => {
+    if (respondida) {
+      resultadoRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, [respondida]);
 
   const q = questoes[idx];
   const certa = q.alternativas.find((a) => a.correta)!;
@@ -135,9 +214,20 @@ export default function Resolver() {
     setAviso(null);
     setAbertas(acertou ? [certa.letra] : [marcada, certa.letra]);
     setRespondida(true);
+    if (!acertou && vozAtiva) {
+      const alt = q.alternativas.find((a) => a.letra === marcada)!;
+      falar(roteiroDeFala(q, alt, certa, confianca), q.audioErro);
+    }
+  }
+
+  function ouvirDeNovo() {
+    if (!marcada || !confianca) return;
+    const alt = q.alternativas.find((a) => a.letra === marcada)!;
+    falar(roteiroDeFala(q, alt, certa, confianca), q.audioErro);
   }
 
   function proxima() {
+    parar();
     if (idx + 1 >= questoes.length) {
       setFim(true);
       return;
@@ -153,6 +243,7 @@ export default function Resolver() {
   }
 
   function recomecar() {
+    parar();
     setIdx(0);
     setRiscadas([]);
     setMarcada(null);
@@ -240,6 +331,17 @@ export default function Resolver() {
           {idx + 1}/{questoes.length}
         </span>
         <button
+          className={`dica ${vozAtiva ? "dica-on" : ""}`}
+          onClick={() => {
+            if (vozAtiva) parar();
+            setVozAtiva(!vozAtiva);
+          }}
+          aria-pressed={vozAtiva}
+          title="A capivara fala quando você errar"
+        >
+          {vozAtiva ? "🔊" : "🔇"} Voz
+        </button>
+        <button
           className={`dica ${dicaAoRiscar ? "dica-on" : ""}`}
           onClick={() => setDicaAoRiscar(!dicaAoRiscar)}
           aria-pressed={dicaAoRiscar}
@@ -313,12 +415,33 @@ export default function Resolver() {
       )}
 
       {respondida && (
-        <section className={`resultado ${acertou ? "res-ok" : "res-erro"}`}>
+        <section
+          ref={resultadoRef}
+          className={`resultado ${acertou ? "res-ok" : "res-erro"}`}
+        >
           <h2>
             {acertou
               ? "Você acertou."
               : `Você marcou a ${marcada}. A certa é a ${certa.letra}.`}
           </h2>
+
+          {!acertou && confianca && (
+            <div className="capivara">
+              <img
+                src="/mascote/capivara-emblema.png"
+                alt="Capivara, mascote do Jurídico Mastigado"
+                className={`capivara-img ${falando ? "falando" : ""}`}
+                width={64}
+                height={64}
+              />
+              <div className="balao">
+                <p>{aberturaDaCapivara(confianca)}</p>
+                <button className="ouvir" onClick={falando ? parar : ouvirDeNovo}>
+                  {falando ? "⏹ Parar" : "▶ Ouvir de novo"}
+                </button>
+              </div>
+            </div>
+          )}
 
           {riscouACerta && (
             <p className="alerta-risco">
