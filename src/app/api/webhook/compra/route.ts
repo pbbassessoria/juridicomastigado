@@ -2,13 +2,15 @@ import { NextResponse } from "next/server";
 import { timingSafeEqual } from "node:crypto";
 import { normalizarEmail } from "../../../../lib/auth";
 import { liberar, revogar } from "../../../../lib/membros";
+import { assinaturaValida } from "../../../../lib/assinatura";
 
 export const runtime = "nodejs";
 
 /**
  * Recebe o aviso da plataforma de pagamento (Kiwify, Hotmart, Eduzz).
- * Segredo: WEBHOOK_SECRET, aceito em ?token=, nos cabeçalhos x-webhook-token /
- * x-hotmart-hottok ou no campo "token" do corpo.
+ * Segredo: WEBHOOK_SECRET. O aviso é aceito se vier com ?signature= (HMAC-SHA1 do corpo,
+ * formato da Kiwify) OU com o segredo em ?token=, nos cabeçalhos x-webhook-token /
+ * x-hotmart-hottok ou no campo "token" do corpo. Sem nenhum dos dois, é recusado.
  * AJUSTAR depois de escolher a plataforma: confira o formato real do payload
  * no painel dela e use o envio de teste. Os campos abaixo cobrem os formatos comuns.
  */
@@ -24,19 +26,29 @@ function emailDe(b: any): string | null {
 function situacao(b: any): "liberar" | "revogar" | "ignorar" {
   const t = [b?.order_status, b?.webhook_event_type, b?.event, b?.status, b?.data?.purchase?.status, b?.data?.status]
     .filter((x) => typeof x === "string").join(" ").toLowerCase();
-  if (/refund|reembols|chargeback|cancel|refused|recusad|expired|disput/.test(t)) return "revogar";
-  if (/\b(paid|approved|aprovad[ao]|complete[d]?|purchase_approved|order_approved|pago)\b/.test(t)) return "liberar";
+  if (/refund|reembols|chargeback|cancel|refused|recusad|expired|disput|subscription_late|atrasad/.test(t)) return "revogar";
+  if (/\b(paid|approved|aprovad[ao]|complete[d]?|purchase_approved|order_approved|subscription_renewed|pago)\b/.test(t)) return "liberar";
   return "ignorar";
 }
 
 export async function POST(req: Request) {
   const esperado = process.env.WEBHOOK_SECRET;
   if (!esperado) return NextResponse.json({ ok: false }, { status: 503 });
-  const corpo = (await req.json().catch(() => null)) as any;
+  // Corpo bruto: a assinatura é calculada sobre ele, então ele não pode ser reescrito antes.
+  const bruto = await req.text();
+  let corpo: any = null;
+  try {
+    corpo = JSON.parse(bruto);
+  } catch {
+    /* corpo que não é JSON: só passa se a assinatura ou o token (na URL/cabeçalho) conferirem */
+  }
   const url = new URL(req.url);
   const recebido =
     url.searchParams.get("token") ?? req.headers.get("x-webhook-token") ?? req.headers.get("x-hotmart-hottok") ?? (typeof corpo?.token === "string" ? corpo.token : "");
-  if (!recebido || !iguais(recebido, esperado)) return NextResponse.json({ ok: false }, { status: 401 });
+  const tokenOk = !!recebido && iguais(recebido, esperado);
+  const assinaturaOk = assinaturaValida(bruto, url.searchParams.get("signature"), esperado);
+  if (!tokenOk && !assinaturaOk) return NextResponse.json({ ok: false }, { status: 401 });
+  if (!corpo) return NextResponse.json({ ok: false }, { status: 400 });
 
   const email = emailDe(corpo);
   const acao = situacao(corpo);
