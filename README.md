@@ -56,3 +56,9 @@ Depois do login, `/questoes` pergunta a área:
 As preferências ficam em `perfis.json`, ao lado de `membros.json` (ou em `PERFIS_ARQUIVO`).
 As matérias são as típicas da carreira: o edital manda. O banco de questões de concursos ainda
 não existe; `/questoes/resolver` usa 3 questões de exemplo até as provas da OAB serem carregadas.
+
+## Banco da OAB
+
+`src/data/oab/`: 560 questões da 1ª fase (exames 41 a 47) com gabarito definitivo, sem as anuladas.
+`/questoes/oab` lista por disciplina e por exame; `/questoes/resolver?area=oab&disc=...` sorteia 10
+questões. Ainda sem explicações por alternativa. Origem, método e pendências em `src/data/oab/LEIAME.md`.

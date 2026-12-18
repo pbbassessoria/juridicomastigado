@@ -62,3 +62,8 @@
 .hub-form legend{font-weight:700;font-size:.92rem;margin-bottom:6px}
 .hub-form .hub-check{flex-direction:row;align-items:center;gap:10px;font-weight:500;background:#fffdf9;border:2px solid #ead9c3;border-radius:12px;padding:10px 14px}
 .hub-form .hub-check input{width:20px;height:20px;accent-color:#6B0F1E}
+.hub-lista{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.hub-lista a{display:flex;justify-content:space-between;align-items:center;background:#fffdf9;border:2px solid #ead9c3;border-radius:14px;padding:11px 16px;text-decoration:none;color:#2a1216;font-weight:600}
+.hub-lista a:hover{border-color:var(--gold)}
+.hub-lista small{background:#6B0F1E12;color:var(--wine);border-radius:99px;padding:1px 10px;font-weight:800;font-size:.78rem}
+.hub-chips a{text-decoration:none;color:inherit}

@@ -2,20 +2,22 @@ export type Alternativa = {
   letra: "A" | "B" | "C" | "D";
   texto: string;
   correta: boolean;
-  /** Por que esta alternativa está certa ou errada. */
-  explicacao: string;
+  /** Por que esta alternativa está certa ou errada. Falta nas questões ainda sem explicação. */
+  explicacao?: string;
 };
 
 export type Questao = {
   id: string;
   disciplina: string;
-  tema: string;
+  tema?: string;
+  /** De onde veio a questão (ex.: "44º Exame de Ordem · questão 12"). Falta nas de exemplo. */
+  origem?: string;
   enunciado: string;
   alternativas: Alternativa[];
   /** A resposta em uma frase. */
-  resumo: string;
+  resumo?: string;
   /** Dispositivos legais e súmulas citados. */
-  fundamento: string[];
+  fundamento?: string[];
   /** Áudio pré-gerado (mp3) da fala da capivara para o erro. Se faltar, usa a voz do aparelho. */
   audioErro?: string;
 };

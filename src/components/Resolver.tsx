@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { questoes, type Alternativa, type Questao } from "../data/questoes";
+import { questoes as exemplos, type Alternativa, type Questao } from "../data/questoes";
 
 type Confianca = "certeza" | "duvida" | "chute";
 
@@ -84,13 +84,28 @@ function roteiroDeFala(
   certa: Alternativa,
   c: Confianca,
 ): string {
-  const explicacaoMarcada = marcada.explicacao.replace(/^Errada\.\s*/, "");
+  const explicacaoMarcada = (marcada.explicacao ?? "").replace(/^Errada\.\s*/, "");
   return paraFala(
-    `${aberturaDaCapivara(c)} Você marcou a ${marcada.letra}. ${explicacaoMarcada} A certa é a ${certa.letra}. ${q.resumo}`,
+    [
+      aberturaDaCapivara(c),
+      `Você marcou a ${marcada.letra}.`,
+      explicacaoMarcada,
+      `A certa é a ${certa.letra}.`,
+      q.resumo ?? "",
+    ]
+      .filter(Boolean)
+      .join(" "),
   );
 }
 
-export default function Resolver() {
+export default function Resolver({
+  questoes: recebidas,
+  novaRodadaHref,
+}: {
+  questoes?: Questao[];
+  novaRodadaHref?: string;
+}) {
+  const questoes = recebidas && recebidas.length > 0 ? recebidas : exemplos;
   const [idx, setIdx] = useState(0);
   const [riscadas, setRiscadas] = useState<string[]>([]);
   const [marcada, setMarcada] = useState<string | null>(null);
@@ -299,9 +314,15 @@ export default function Resolver() {
           </p>
         </section>
         <div className="barra-acao">
-          <button className="botao" onClick={recomecar}>
-            Refazer rodada
-          </button>
+          {novaRodadaHref ? (
+            <a className="botao botao-link" href={novaRodadaHref}>
+              Nova rodada
+            </a>
+          ) : (
+            <button className="botao" onClick={recomecar}>
+              Refazer rodada
+            </button>
+          )}
         </div>
       </main>
     );
@@ -353,8 +374,8 @@ export default function Resolver() {
 
       <div className="etiquetas">
         <span className="etiqueta">{q.disciplina}</span>
-        <span className="etiqueta etiqueta-suave">{q.tema}</span>
-        <span className="etiqueta etiqueta-suave">Questão de exemplo</span>
+        {q.tema && <span className="etiqueta etiqueta-suave">{q.tema}</span>}
+        <span className="etiqueta etiqueta-suave">{q.origem ?? "Questão de exemplo"}</span>
       </div>
 
       <p className="enunciado">{q.enunciado}</p>
@@ -450,7 +471,13 @@ export default function Resolver() {
             </p>
           )}
 
-          <p className="resumo-frase">{q.resumo}</p>
+          {q.resumo && <p className="resumo-frase">{q.resumo}</p>}
+          {!q.alternativas.some((a) => a.explicacao) && (
+            <p className="sem-exp">
+              O gabarito acima é o definitivo da banca. A explicação desta questão
+              ainda está em preparação.
+            </p>
+          )}
           {confianca && (
             <p className="leitura">{leituraDaConfianca(acertou, confianca)}</p>
           )}
@@ -484,7 +511,7 @@ export default function Resolver() {
                   {aberta && (
                     <div className="exp-corpo">
                       <p className="exp-alt">{a.texto}</p>
-                      <p>{a.explicacao}</p>
+                      <p>{a.explicacao ?? "Explicação em preparação."}</p>
                     </div>
                   )}
                 </li>
@@ -492,14 +519,16 @@ export default function Resolver() {
             })}
           </ul>
 
-          <div className="fundamento">
-            <b>Fundamento</b>
-            <ul>
-              {q.fundamento.map((f) => (
-                <li key={f}>{f}</li>
-              ))}
-            </ul>
-          </div>
+          {q.fundamento && q.fundamento.length > 0 && (
+            <div className="fundamento">
+              <b>Fundamento</b>
+              <ul>
+                {q.fundamento.map((f) => (
+                  <li key={f}>{f}</li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           <button
             className="reportar"
