@@ -36,6 +36,9 @@ com a URL de um mp3: ele tem prioridade sobre a voz do aparelho.
 - `/entrar` login por link enviado ao e-mail da compra (sem senha).
 - `/questoes` a plataforma, só para membros. Reembolso derruba o acesso.
 - `/api/webhook/compra` recebe o aviso da Kiwify/Hotmart/Eduzz e libera ou revoga o e-mail.
+  Aceita `?signature=` (HMAC-SHA1 do corpo, formato da Kiwify, a confirmar com o envio de teste)
+  ou o segredo em `?token=`. Renovação libera; reembolso, chargeback, cancelamento e atraso revogam.
+  Testes da assinatura: `node --test src/lib/assinatura.test.ts`.
 - `/privacidade` e `/termos`: rascunhos, precisam de revisão jurídica.
 
 Variáveis de ambiente: veja `.env.example`. Teste local sem enviar e-mail: `EMAIL_DEV_LOG=1`
