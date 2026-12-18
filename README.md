@@ -41,3 +41,18 @@ com a URL de um mp3: ele tem prioridade sobre a voz do aparelho.
 Variáveis de ambiente: veja `.env.example`. Teste local sem enviar e-mail: `EMAIL_DEV_LOG=1`
 (o link de login aparece no console). Os membros ficam em `MEMBROS_ARQUIVO` (JSON); em
 produção use um caminho que sobreviva aos deploys ou troque `src/lib/membros.ts` por um banco.
+
+## Áreas do membro (OAB e Concursos)
+
+Depois do login, `/questoes` pergunta a área:
+
+- `/questoes/oab`: matérias da 1ª fase, data do exame e botão para resolver questões.
+- `/questoes/concursos`: Polícia Penal, Polícia Civil, Brigada Militar (RS), PM, PF, PRF,
+  Bombeiros, Guarda Municipal e Tribunais (`src/data/concursos.ts`).
+- `/questoes/concursos/[carreira]`: o aluno informa estado, cargo, data da prova e as matérias
+  em que tem mais dificuldade; o painel mostra a contagem regressiva e as matérias, com o foco
+  dele em primeiro lugar.
+
+As preferências ficam em `perfis.json`, ao lado de `membros.json` (ou em `PERFIS_ARQUIVO`).
+As matérias são as típicas da carreira: o edital manda. O banco de questões de concursos ainda
+não existe; `/questoes/resolver` usa 3 questões de exemplo até as provas da OAB serem carregadas.

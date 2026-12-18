@@ -13,6 +13,7 @@ export default async function Layout({ children }: { children: React.ReactNode }
   return (
     <>
       <div className="pg-bar">
+        <a href="/questoes">Início</a>
         <span>{email}</span>
         <form action="/api/auth/sair" method="post"><button type="submit">Sair</button></form>
       </div>
