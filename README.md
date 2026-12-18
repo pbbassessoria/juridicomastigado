@@ -29,3 +29,15 @@ Quando o aluno erra, a capivara fala uma abertura (conforme a confiança marcada
 explicação da alternativa marcada e a resposta certa. Hoje usa a voz do aparelho
 (Web Speech API, pt-BR). Para usar áudio pré-gerado, preencha `audioErro` na questão
 com a URL de um mp3: ele tem prioridade sobre a voz do aparelho.
+
+## Site, venda e área do membro
+
+- `/` landing de venda (pagamento único). Preço em `src/config.ts`.
+- `/entrar` login por link enviado ao e-mail da compra (sem senha).
+- `/questoes` a plataforma, só para membros. Reembolso derruba o acesso.
+- `/api/webhook/compra` recebe o aviso da Kiwify/Hotmart/Eduzz e libera ou revoga o e-mail.
+- `/privacidade` e `/termos`: rascunhos, precisam de revisão jurídica.
+
+Variáveis de ambiente: veja `.env.example`. Teste local sem enviar e-mail: `EMAIL_DEV_LOG=1`
+(o link de login aparece no console). Os membros ficam em `MEMBROS_ARQUIVO` (JSON); em
+produção use um caminho que sobreviva aos deploys ou troque `src/lib/membros.ts` por um banco.
