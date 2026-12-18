@@ -1,0 +1,1002 @@
+{
+ "oab-45-01": {
+  "resumo": "A publicidade de serviços de advocacia não pode ser feita em conjunto com outra atividade, nem mesmo a consultoria empresarial.",
+  "fundamento": [
+   "Estatuto da Advocacia e da OAB (Lei 8.906/1994)",
+   "Provimento 205/2021 do Conselho Federal da OAB (publicidade)"
+  ],
+  "alts": {
+   "A": "Certa. A divulgação da advocacia deve ser sóbria e não pode ser misturada com a de outra atividade. Por isso é vedada a publicidade conjunta de serviços jurídicos e de consultoria empresarial.",
+   "B": "Errada. A regra não muda conforme o meio de divulgação. Seja em panfletos ou redes sociais, a publicidade da advocacia não pode ser conjunta com outra atividade.",
+   "C": "Errada. A afinidade ou complementaridade entre as atividades não autoriza a divulgação conjunta. O enunciado cobra a regra de publicidade, e ela veda a mistura.",
+   "D": "Errada. Sobriedade e ausência de erro são exigências da publicidade, mas não tornam lícita a divulgação em conjunto com outra atividade."
+  }
+ },
+ "oab-45-02": {
+  "resumo": "Atos privativos de advogado praticados por quem não é inscrito ou por quem está suspenso são nulos.",
+  "fundamento": [
+   "Lei 8.906/1994, art. 4º, caput e parágrafo único"
+  ],
+  "alts": {
+   "A": "Certa. Os atos privativos de advocacia praticados por advogado suspenso são nulos. O suspenso está impedido de exercer a profissão durante a sanção.",
+   "B": "Errada. A ratificação pelo cliente não convalida atos privativos praticados por quem não tem inscrição na OAB. Esses atos são nulos.",
+   "C": "Errada. Helena não é advogada e a restrição de tema ou de via (extrajudicial) não torna válidos atos privativos de advocacia. A representação em audiências é ato privativo.",
+   "D": "Errada. Os atos de ambos são nulos, não meramente anuláveis, e não há convalidação. Conhecimento jurídico sem inscrição na OAB não habilita para atos privativos."
+  }
+ },
+ "oab-45-03": {
+  "resumo": "O titular de serviço notarial e de registro está incompatível com a advocacia, o que veda o exercício até em causa própria.",
+  "fundamento": [
+   "Lei 8.906/1994, art. 28, IV",
+   "Lei 8.906/1994, art. 30"
+  ],
+  "alts": {
+   "A": "Errada. A incompatibilidade proíbe a advocacia em qualquer hipótese, inclusive em causa própria. A permissão da causa própria existe para casos de impedimento, não de incompatibilidade.",
+   "B": "Errada. A atividade notarial e de registro gera incompatibilidade com a advocacia, não é livre.",
+   "C": "Certa. Os que exercem serviços notariais e de registro estão em situação de incompatibilidade. Ela é total e proíbe a advocacia, inclusive em causa própria.",
+   "D": "Errada. Isso descreve impedimento (que limita a atuação contra certas entidades), mas o caso é de incompatibilidade, que proíbe toda a advocacia."
+  }
+ },
+ "oab-45-04": {
+  "resumo": "A jornada do advogado empregado em dedicação exclusiva é de no máximo 8 horas diárias e 40 semanais, e as horas excedentes têm adicional de no mínimo 100%.",
+  "fundamento": [
+   "Lei 8.906/1994, art. 20"
+  ],
+  "alts": {
+   "A": "Errada. Mesmo respeitando 40 horas semanais, o Estatuto não admite jornada diária de 10 horas. O adicional de 50% também é insuficiente.",
+   "B": "Errada. Concentrar a jornada em quatro dias de 10 horas não afasta o limite diário de 8 horas, e há direito ao adicional pelas horas excedentes.",
+   "C": "Certa. O Estatuto limita a dedicação exclusiva a 8 horas diárias e 40 semanais, e as horas excedentes têm adicional não inferior a 100%. Cláusula contratual em contrário é inválida.",
+   "D": "Errada. O limite diário de 8 horas existe e foi desrespeitado. Só o adicional de 100% está correto nesta alternativa; o restante contraria o Estatuto."
+  }
+ },
+ "oab-45-05": {
+  "resumo": "Falsa prova de requisito para inscrição na OAB leva à exclusão, que exige voto de dois terços dos membros do Conselho Seccional.",
+  "fundamento": [
+   "Lei 8.906/1994, art. 34, XXVI",
+   "Lei 8.906/1994, art. 38, II e parágrafo único",
+   "Lei 8.906/1994, art. 43"
+  ],
+  "alts": {
+   "A": "Errada. A apuração de infração disciplinar cabe, em regra, ao Conselho Seccional em cujo território ocorreu a infração, não ao Conselho Federal.",
+   "B": "Certa. Fazer falsa prova de requisito de inscrição é infração punida com exclusão, e a exclusão exige voto de dois terços dos membros do Conselho Seccional competente.",
+   "C": "Errada. A sanção para essa infração é a exclusão, não a suspensão até apresentar documento idôneo.",
+   "D": "Errada. A prescrição é de cinco anos, mas conta da constatação oficial do fato, e não da data do uso do documento. Como a denúncia é recente em relação a isso, não há prescrição."
+  }
+ },
+ "oab-45-06": {
+  "resumo": "O advogado não pode ser obrigado a depor sobre fato relacionado a quem foi seu cliente, mesmo se o ex-cliente autorizar ou pedir.",
+  "fundamento": [
+   "Lei 8.906/1994, art. 7º, XIX"
+  ],
+  "alts": {
+   "A": "Certa. O Estatuto permite ao advogado recusar-se a depor sobre fato relacionado a pessoa de quem seja ou foi advogado, mesmo quando autorizado ou solicitado pelo constituinte.",
+   "B": "Errada. A autorização ou o pedido do ex-cliente não obriga o advogado a depor. A recusa é prerrogativa dele.",
+   "C": "Errada. Não existe exceção que obrigue o advogado a quebrar o sigilo profissional em processos de crimes dolosos contra a vida.",
+   "D": "Errada. Terminar a relação profissional não faz cessar a prerrogativa: ela alcança quem seja ou foi advogado da pessoa."
+  }
+ },
+ "oab-45-07": {
+  "resumo": "A advogada lactante tem direito a acesso a creche, onde houver, ou a local adequado ao atendimento do bebê.",
+  "fundamento": [
+   "Lei 8.906/1994, art. 7º-A"
+  ],
+  "alts": {
+   "A": "Errada. A vaga em garagem é direito da advogada gestante, não da lactante.",
+   "B": "Errada. A suspensão de prazos exige que a advogada seja a única patrona da causa, e Ana é apenas uma das advogadas constituídas.",
+   "C": "Errada. A entrada sem detectores de metais e raios X é direito da gestante, e Ana é lactante.",
+   "D": "Certa. A advogada lactante tem direito a acesso a creche, onde houver, ou a local adequado ao atendimento das necessidades do bebê."
+  }
+ },
+ "oab-45-08": {
+  "resumo": "O advogado não pode integrar mais de uma sociedade de advogados com sede ou filial na mesma base territorial do Conselho Seccional, sendo a unipessoal incluída.",
+  "fundamento": [
+   "Lei 8.906/1994, art. 15"
+  ],
+  "alts": {
+   "A": "Errada. Atuar em processos distintos ou sem conflito não resolve. A vedação é de integrar duas sociedades na mesma base territorial.",
+   "B": "Certa. Para ingressar na sociedade de Abraão, Pedro precisaria encerrar a sociedade unipessoal, pois não pode integrar duas sociedades na mesma base territorial.",
+   "C": "Errada. Uma declaração de independência profissional não afasta a vedação legal.",
+   "D": "Errada. A filial em outra área territorial não resolve, pois a nova sociedade continuaria com sede no Estado Alfa, mesma base territorial da unipessoal."
+  }
+ },
+ "oab-45-09": {
+  "resumo": "Para Rousseau, a associação que une todos e preserva a liberdade de cada um é o Contrato Social.",
+  "fundamento": [
+   "Rousseau, Do Contrato Social"
+  ],
+  "alts": {
+   "A": "Errada. A luta de classes é ideia marxista e não responde ao problema de Rousseau.",
+   "B": "Certa. O trecho é a formulação do problema fundamental que Rousseau resolve com o Contrato Social, em que cada um, unindo-se a todos, obedece apenas a si mesmo.",
+   "C": "Errada. A união das nações remete a outros autores e não é a resposta de Rousseau a esse problema.",
+   "D": "Errada. O utilitarismo é de outra tradição (Bentham e Mill) e não aparece no trecho."
+  }
+ },
+ "oab-45-10": {
+  "resumo": "I é interpretação restritiva, II é especificadora e III é extensiva.",
+  "fundamento": [
+   "Teoria da interpretação jurídica"
+  ],
+  "alts": {
+   "A": "Errada. Inverte as respostas. No caso III, estender o benefício à mãe adotiva é interpretação extensiva, não axiológica.",
+   "B": "Errada. O caso I não é axiológico no sentido da alternativa, e a ordem apresentada não corresponde aos casos.",
+   "C": "Certa. No caso I o tribunal exclui os cães-guias do alcance da norma (restritiva). No II a interpretação fica no sentido textual (especificadora). No III amplia a licença à mãe adotiva (extensiva).",
+   "D": "Errada. O caso I é restritivo, não especificador, e o caso III é extensivo, não teleológico. Observação: o enunciado traz erro de numeração (dois itens II), provavelmente de leitura."
+  }
+ },
+ "oab-45-11": {
+  "resumo": "Ações afirmativas, como cotas temporárias, concretizam a igualdade material e são compatíveis com a Constituição.",
+  "fundamento": [
+   "CF/1988, art. 5º, caput",
+   "CF/1988, art. 3º, III e IV"
+  ],
+  "alts": {
+   "A": "Errada. A Constituição não veda ações afirmativas em cursos de pós-graduação.",
+   "B": "Errada. A autonomia universitária não dá liberdade total para qualquer critério de acesso. Há de respeitar a Constituição e a lei.",
+   "C": "Certa. A igualdade material admite ações afirmativas em favor de grupos historicamente desfavorecidos, normalmente por tempo definido.",
+   "D": "Errada. A igualdade formal não esgota o princípio da isonomia. A igualdade material justifica tratar desigualmente quem está em desigualdade histórica."
+  }
+ },
+ "oab-45-12": {
+  "resumo": "A lei municipal que impede estabelecimentos do mesmo ramo em certa distância viola a livre concorrência.",
+  "fundamento": [
+   "CF/1988, art. 170, IV",
+   "Súmula Vinculante 49 do STF"
+  ],
+  "alts": {
+   "A": "Errada. A autonomia municipal não permite lei que viole a Constituição, como a livre concorrência.",
+   "B": "Errada. Município é ente federativo e pode editar lei complementar quando a ordem jurídica o prevê. O argumento é falso.",
+   "C": "Errada. Não se trata de conflito hierárquico com lei federal. A lei municipal viola diretamente a livre concorrência.",
+   "D": "Certa. Segundo a Súmula Vinculante 49, ofende a livre concorrência lei municipal que impede a instalação de estabelecimentos comerciais do mesmo ramo em determinada área."
+  }
+ },
+ "oab-45-13": {
+  "resumo": "Quem tem menos de 60 anos e crédito não alimentar segue a ordem cronológica dos precatórios.",
+  "fundamento": [
+   "CF/1988, art. 100, caput e § 2º"
+  ],
+  "alts": {
+   "A": "Errada. A Constituição estabelece a ordem cronológica de apresentação dos precatórios como regra para créditos não alimentares.",
+   "B": "Certa. Marcos e Joana têm menos de 60 anos e créditos não alimentares, portanto seguem a ordem cronológica de apresentação dos precatórios.",
+   "C": "Errada. O pagamento imediato não existe para ambos. A preferência por idade aplica-se a débitos alimentares de titulares com 60 anos ou mais (e outras hipóteses legais).",
+   "D": "Errada. Joana tem 58 anos, não alcança o critério de idade. A preferência não depende de ser mais velha que outro credor."
+  }
+ },
+ "oab-45-14": {
+  "resumo": "Os Estados têm competência remanescente para legislar sobre o que a Constituição não reservou a outros entes.",
+  "fundamento": [
+   "CF/1988, art. 25, § 1º"
+  ],
+  "alts": {
+   "A": "Certa. Aos Estados são reservadas as competências que não lhes sejam vedadas pela Constituição. A Assembleia Legislativa pode legislar sobre matéria não atribuída a outro ente.",
+   "B": "Errada. Não há competência exclusiva da União para a matéria, pois ela não está no rol expresso.",
+   "C": "Errada. A omissão não leva à competência municipal. O Município legisla sobre interesse local e suplementa a legislação federal e estadual.",
+   "D": "Errada. Não é necessária autorização do Congresso Nacional para o Estado exercer sua competência remanescente."
+  }
+ },
+ "oab-45-15": {
+  "resumo": "Lei anterior à CF não pode ser objeto de ADI. O caminho é a ADPF, e a fungibilidade não vale em caso de erro grosseiro.",
+  "fundamento": [
+   "CF/1988, art. 102, § 1º",
+   "Lei 9.882/1999, art. 1º, parágrafo único, I"
+  ],
+  "alts": {
+   "A": "Errada. A continuidade da lei por recepção não torna a ADI cabível. A ADI não serve para lei anterior à Constituição.",
+   "B": "Errada. A fungibilidade não é admitida em qualquer caso, e erro grosseiro a impede.",
+   "C": "Errada. A alternativa acerta ao dizer que a ADI não serve contra lei pré-constitucional, mas erra ao afirmar o cabimento da ADC com esse fim.",
+   "D": "Certa. A via adequada para impugnar a lei pré-constitucional é a ADPF. A ADI contra essa lei seria erro grosseiro, que o STF não admite converter."
+  }
+ },
+ "oab-45-16": {
+  "resumo": "Segundo o gabarito oficial, Mariana mantém a nacionalidade brasileira.",
+  "fundamento": [
+   "CF/1988, art. 12, § 4º"
+  ],
+  "alts": {
+   "A": "Certa. Segundo o gabarito oficial, a perda não ocorre sem a exigência prevista na Constituição, e Mariana não pediu expressamente para renunciar. Há dúvida sobre este gabarito, pois a Constituição prevê perda por aquisição voluntária de outra nacionalidade.",
+   "B": "Errada. A comunicação prévia ao governo não é requisito previsto para evitar a perda.",
+   "C": "Errada. A perda não depende de deixar de votar ou de manter propriedades no Brasil.",
+   "D": "Errada. Segundo o gabarito oficial, esta alternativa está errada porque a perda não é automática. Atenção: o dispositivo constitucional sobre aquisição de outra nacionalidade pode gerar dúvida."
+  }
+ },
+ "oab-45-17": {
+  "resumo": "A Convenção 169 da OIT reconhece o direito de propriedade dos povos originários sobre terras tradicionalmente ocupadas.",
+  "fundamento": [
+   "Convenção 169 da OIT, art. 14",
+   "CF/1988, art. 231"
+  ],
+  "alts": {
+   "A": "Errada. O usufruto exclusivo tem limites, e a autodeterminação não autoriza por si só o cultivo de organismos geneticamente modificados.",
+   "B": "Certa. A Convenção 169 da OIT reconhece o direito de propriedade e de posse dos povos interessados sobre as terras que tradicionalmente ocupam.",
+   "C": "Errada. A Constituição declara nulos os atos que tenham por objeto a ocupação, o domínio ou a posse das terras indígenas, o que impede o arrendamento.",
+   "D": "Errada. A Corte IDH reconhece a propriedade coletiva, e a Constituição reconhece direitos originários, ficando as terras como bens da União com usufruto exclusivo dos povos."
+  }
+ },
+ "oab-45-18": {
+  "resumo": "O direito à proteção judicial inclui a execução efetiva das decisões definitivas.",
+  "fundamento": [
+   "Convenção Americana de Direitos Humanos (Pacto de São José), art. 25"
+  ],
+  "alts": {
+   "A": "Certa. Segundo a jurisprudência da Corte IDH, a proteção judicial não termina na sentença. O Estado deve garantir meios para executá-la de forma efetiva.",
+   "B": "Errada. A garantia exige recursos efetivos e eficazes, não basta a previsão formal.",
+   "C": "Errada. A Corte IDH pode examinar os processos internos para verificar se houve violação das obrigações internacionais.",
+   "D": "Errada. Nas graves violações, a anistia não é justificativa legítima. Casos como Barrios Altos tratam como incompatíveis com a Convenção as anistias para graves violações."
+  }
+ },
+ "oab-45-19": {
+  "resumo": "A lei eleitoral veda ceder bens públicos a partidos, mas ressalva a realização de convenção partidária.",
+  "fundamento": [
+   "Lei 9.504/1997, art. 73, I"
+  ],
+  "alts": {
+   "A": "Errada. A norma ressalva a convenção partidária, e não exige o pagamento de aluguel.",
+   "B": "Errada. Não há conduta vedada nesse caso, justamente por causa da ressalva. O fundamento da alternativa é equivocado.",
+   "C": "Certa. A regra geral proíbe ceder bens públicos em benefício de partidos, mas ressalva a realização de convenção partidária. A decisão de João é correta.",
+   "D": "Errada. Não existe dever de ceder imóveis públicos a todos que solicitarem. A regra geral é a vedação, com a exceção da convenção."
+  }
+ },
+ "oab-45-20": {
+  "resumo": "O Fundo Partidário tem recursos públicos e privados, deve ser aplicado conforme a lei e tem prestação de contas à Justiça Eleitoral.",
+  "fundamento": [
+   "Lei 9.096/1995, art. 38",
+   "Lei 9.096/1995, art. 44"
+  ],
+  "alts": {
+   "A": "Certa. O Fundo Partidário recebe multas, dotações da União e doações, e deve ser aplicado nas finalidades da lei, com prestação de contas à Justiça Eleitoral.",
+   "B": "Errada. A prestação de contas é à Justiça Eleitoral, não apenas à direção nacional do partido.",
+   "C": "Errada. A aplicação não é livre, pois as finalidades são as autorizadas em lei, e a prestação de contas é obrigatória.",
+   "D": "Errada. A aplicação segue as finalidades legais, não as livres do estatuto, e as contas são prestadas à Justiça Eleitoral, não ao TCU."
+  }
+ },
+ "oab-45-21": {
+  "resumo": "O estrangeiro impedido de ingressar no país na fronteira ou aeroporto sofre repatriação.",
+  "fundamento": [
+   "Lei 13.445/2017, art. 49"
+  ],
+  "alts": {
+   "A": "Errada. A extradição é entrega a outro Estado para julgamento ou cumprimento de pena, o que não ocorre aqui.",
+   "B": "Errada. A expulsão já ocorreu em 2020. Agora o ato é impedimento de ingresso, não nova expulsão.",
+   "C": "Errada. A deportação é para quem está em situação migratória irregular no país. Hector sequer entrou.",
+   "D": "Certa. A repatriação é a devolução de pessoa em situação de impedimento ao país de procedência ou nacionalidade. Hector foi impedido de entrar."
+  }
+ },
+ "oab-45-22": {
+  "resumo": "O visto temporário pode ser concedido para residência por tempo determinado, inclusive para atividade religiosa ou serviço voluntário.",
+  "fundamento": [
+   "Lei 13.445/2017, art. 14"
+  ],
+  "alts": {
+   "A": "Errada. O visto de visita não serve para estabelecer residência, e tratamento de saúde com residência indeterminada não se enquadra nele.",
+   "B": "Errada. A dispensa de visto em escala ou conexão vale quando o visitante permanece na área de trânsito internacional, não quando sai dela.",
+   "C": "Certa. O visto temporário é concedido a quem vem ao Brasil para residir por tempo determinado, incluindo as finalidades de atividade religiosa ou serviço voluntário.",
+   "D": "Errada. O visto diplomático pode ser estendido a dependentes das autoridades e funcionários estrangeiros em missão oficial."
+  }
+ },
+ "oab-45-23": {
+  "resumo": "A despesa pública segue a ordem empenho, liquidação e pagamento, e o pagamento só ocorre após a liquidação.",
+  "fundamento": [
+   "Lei 4.320/1964, arts. 58 a 65"
+  ],
+  "alts": {
+   "A": "Certa. A sequência legal é empenho, liquidação (verificação da entrega ou da obra) e, por fim, pagamento. O pagamento antecipado logo após a licitação contraria a lei.",
+   "B": "Errada. O empenho e a liquidação continuam sendo exigidos, não foram extintos.",
+   "C": "Errada. A reputação da empresa não dispensa empenho e liquidação, nem permite pagamento antecipado nessas condições.",
+   "D": "Errada. O empenho é ato da autoridade competente do ente, não do Tribunal de Contas, que fiscaliza."
+  }
+ },
+ "oab-45-24": {
+  "resumo": "A limitação de empenho não alcança obrigações legais, serviço da dívida e as ressalvadas pela LDO. Material de consumo pode ser limitado.",
+  "fundamento": [
+   "Lei Complementar 101/2000 (LRF), art. 9º, caput e § 2º"
+  ],
+  "alts": {
+   "A": "Errada. As obrigações constitucionais e legais não podem ser objeto de limitação de empenho.",
+   "B": "Errada. O serviço da dívida está expressamente fora da limitação.",
+   "C": "Errada. Despesas de fundos criados por lei com finalidade protegida costumam ter ressalva própria. A alternativa certa é a de despesa discricionária comum.",
+   "D": "Certa. A despesa com material de consumo é discricionária e não está entre as ressalvas, por isso pode ser limitada para cumprir as metas fiscais."
+  }
+ },
+ "oab-45-25": {
+  "resumo": "Sem previsão de vigência, a lei começa a valer em todo o país 45 dias após a publicação.",
+  "fundamento": [
+   "Decreto-Lei 4.657/1942 (LINDB), art. 1º"
+  ],
+  "alts": {
+   "A": "Errada. Trinta dias não é o prazo da LINDB para a omissão da lei.",
+   "B": "Certa. Na omissão, a lei começa a vigorar em todo o país 45 dias depois de publicada. A lei só ampliou prazo de pagamento, não tendo regra tributária especial.",
+   "C": "Errada. Noventa dias é prazo da noventena, que vale para criar ou aumentar tributos, e não é o caso.",
+   "D": "Errada. A anterioridade do exercício vale para instituir ou aumentar tributos, e ampliar o prazo de pagamento não é isso."
+  }
+ },
+ "oab-45-26": {
+  "resumo": "A lei de 29/12/2024 só podia gerar cobrança depois de 90 dias da publicação (noventena).",
+  "fundamento": [
+   "CF, art. 150, III, b e c",
+   "CF, art. 150, §1º"
+  ],
+  "alts": {
+   "A": "Errada. A lei foi publicada em 29/12/2024: a anterioridade anual até seria cumprida em 1º/1/2025, mas falta a nonagesimal. Cobrar a partir de 1º/1 desrespeita o prazo de 90 dias.",
+   "B": "Errada. A instituição de IPVA sobre veículos aéreos e aquáticos é constitucional (EC 132/2023, que alterou o art. 155, §6º, II). O vício aqui é de prazo, não de competência.",
+   "C": "Certa. Instituir ou aumentar tributo exige respeitar a anterioridade anual e a noventena (art. 150, III, b e c). O IPVA só escapa da noventena na fixação da base de cálculo (art. 150, §1º), não na criação da incidência. Então a cobrança só valia após 90 dias da publicação.",
+   "D": "Errada. Desde a EC 132/2023 o IPVA alcança também veículos aéreos e aquáticos, então a lei pode abranger os dois."
+  }
+ },
+ "oab-45-27": {
+  "resumo": "O prazo prescricional conta do dia seguinte ao vencimento da guia, já que a declaração constituiu o crédito.",
+  "fundamento": [
+   "CTN, art. 174",
+   "Súmula 436 do STJ"
+  ],
+  "alts": {
+   "A": "Errada. O fato gerador não é termo inicial da prescrição. Antes da constituição do crédito corre decadência.",
+   "B": "Certa. A declaração do contribuinte constituiu o crédito (Súmula 436 do STJ), e a prescrição passa a correr no dia seguinte ao vencimento da guia, quando o Fisco pode cobrar.",
+   "C": "Errada. O início do exercício seguinte é regra de outro cenário (como lançamento de ofício) e não se aplica aqui.",
+   "D": "Errada. A entrega da declaração constitui o crédito, mas não é o fato gerador, e a prescrição só começa após o vencimento."
+  }
+ },
+ "oab-45-28": {
+  "resumo": "A entidade tomadora responde como responsável tributária pela retenção do ISS não retido.",
+  "fundamento": [
+   "CTN, art. 128",
+   "CF/1988, art. 150, VI, c"
+  ],
+  "alts": {
+   "A": "Errada. A imunidade protege o patrimônio, a renda e os serviços da própria entidade. O ISS da obra é devido pela construtora.",
+   "B": "Certa. Por lei local, a tomadora era responsável pela retenção. Ao não reter, pode ser cobrada como responsável tributária.",
+   "C": "Errada. A entidade não é contribuinte do ISS, que é da prestadora (construtora).",
+   "D": "Errada. A imunidade não afasta a obrigação de reter e recolher imposto de terceiro como responsável."
+  }
+ },
+ "oab-45-29": {
+  "resumo": "O Município não tem competência constitucional para criar imposto sobre licença de funcionamento.",
+  "fundamento": [
+   "CF/1988, art. 156",
+   "CF/1988, art. 145, II"
+  ],
+  "alts": {
+   "A": "Errada. A ação declaratória é a via preventiva, antes do lançamento. A anulatória é para ato já praticado.",
+   "B": "Errada. Mesmo lei complementar municipal não criaria o imposto, pois falta competência. Impostos municipais são criados por lei ordinária.",
+   "C": "Errada. A lei foi publicada em julho de 2025 e produziria efeitos em janeiro de 2026, mais de 90 dias depois.",
+   "D": "Certa. Os impostos municipais são os previstos no art. 156 da Constituição, e não há imposto sobre licença de funcionamento (cabe, no máximo, taxa). Falta competência ao Município."
+  }
+ },
+ "oab-45-30": {
+  "resumo": "A decisão que invalida ato administrativo deve indicar expressamente as consequências jurídicas e administrativas.",
+  "fundamento": [
+   "Decreto-Lei 4.657/1942 (LINDB), art. 21"
+  ],
+  "alts": {
+   "A": "Errada. A invalidação não é automática. A LINDB exige considerar as consequências e evitar ônus anormais ou excessivos.",
+   "B": "Certa. A decisão que decretar a invalidação de ato, nas esferas administrativa, controladora ou judicial, deve indicar de modo expresso suas consequências jurídicas e administrativas (LINDB, art. 21).",
+   "C": "Errada. Nem todo vício leva à invalidação necessariamente. É possível ponderar alternativas, inclusive convalidação.",
+   "D": "Errada. A invalidação exige motivação e respeito ao contraditório e à ampla defesa quando atinge interesses de terceiros."
+  }
+ },
+ "oab-45-31": {
+  "resumo": "O contratado tem direito à extinção por suspensão superior a 3 meses por ordem da Administração, podendo ser consensual, por mediação ou judicial.",
+  "fundamento": [
+   "Lei 14.133/2021, art. 137, § 2º",
+   "Lei 14.133/2021, art. 138"
+  ],
+  "alts": {
+   "A": "Errada. O prazo relevante é de mais de três meses de suspensão por ordem escrita, e não doze meses.",
+   "B": "Errada. A suspensão sem justificativa por mais de três meses dá direito à extinção, mesmo sem inadimplemento.",
+   "C": "Errada. A extinção consensual é prevista e a lei estimula meios alternativos de solução de controvérsias.",
+   "D": "Certa. Com a suspensão por mais de três meses, o contratado pode pedir extinção. A lei admite extinção consensual (acordo, conciliação, mediação, comitê de disputas) ou por decisão judicial."
+  }
+ },
+ "oab-45-32": {
+  "resumo": "Cabe agravo de instrumento das decisões interlocutórias na ação de improbidade.",
+  "fundamento": [
+   "Lei 8.429/1992, art. 17, § 21",
+   "Lei 8.429/1992, art. 17-B"
+  ],
+  "alts": {
+   "A": "Certa. Na ação de improbidade, das decisões interlocutórias cabe agravo de instrumento, inclusive a que afasta preliminares.",
+   "B": "Errada. O bem de família não está sujeito a indisponibilidade, e a medida exige requisitos como perigo de dano.",
+   "C": "Errada. A sanção é suspensão dos direitos políticos, não cassação, que é vedada pela Constituição.",
+   "D": "Errada. O acordo exige o ressarcimento integral do dano, e não 80%."
+  }
+ },
+ "oab-45-33": {
+  "resumo": "O servidor investido em mandato de prefeito fica afastado do cargo, podendo optar pela remuneração.",
+  "fundamento": [
+   "Lei 8.112/1990, art. 94"
+  ],
+  "alts": {
+   "A": "Certa. Investido no mandato de prefeito, o servidor é afastado do cargo e pode optar pela sua remuneração.",
+   "B": "Errada. A filiação partidária não é vedada, e a exoneração não é exigida para candidatura.",
+   "C": "Errada. O servidor não acumula vantagens do cargo com a remuneração do mandato de prefeito, pois deve optar.",
+   "D": "Errada. A licença para atividade política tem outro prazo e regras e não começa em 1º de janeiro."
+  }
+ },
+ "oab-45-34": {
+  "resumo": "Manutenção de veículos até o limite legal é hipótese de licitação dispensável.",
+  "fundamento": [
+   "Lei 14.133/2021, art. 75, I"
+  ],
+  "alts": {
+   "A": "Errada. Não se trata de inexigibilidade, que exige inviabilidade de competição.",
+   "B": "Errada. Há previsão legal de contratação direta para esse caso.",
+   "C": "Errada. A lei não exige que o estabelecimento esteja nos limites territoriais do ente.",
+   "D": "Certa. Serviços de manutenção de veículos automotores até o limite do art. 75, I, são dispensáveis de licitação. R$ 60.000 está dentro do limite."
+  }
+ },
+ "oab-45-35": {
+  "resumo": "A responsabilidade ambiental é objetiva e solidária, e a obrigação é propter rem.",
+  "fundamento": [
+   "Lei 6.938/1981, art. 14, § 1º",
+   "Súmula 623 do STJ"
+  ],
+  "alts": {
+   "A": "Errada. A omissão no dever de fiscalização pode gerar responsabilidade do ente, e a alternativa afirma o contrário.",
+   "B": "Errada. Respondem todos os que contribuíram para o dano, não só o autor direto.",
+   "C": "Errada. O adquirente do imóvel pode responder, pois a obrigação ambiental é propter rem.",
+   "D": "Certa. Todos que concorrem para o dano, por ação ou omissão, podem ser responsabilizados. A obrigação ambiental é propter rem (Súmula 623 do STJ)."
+  }
+ },
+ "oab-45-36": {
+  "resumo": "O Ibama licencia atividades com impacto em dois ou mais Estados.",
+  "fundamento": [
+   "Resolução Conama 237/1997, art. 4º"
+  ],
+  "alts": {
+   "A": "Errada. Atividade em mais de um Estado não é de competência do órgão estadual de um deles.",
+   "B": "Errada. Os órgãos estaduais não licenciam em conjunto neste caso.",
+   "C": "Certa. Pela Resolução Conama 237/1997, compete ao Ibama licenciar empreendimentos localizados ou desenvolvidos em dois ou mais Estados.",
+   "D": "Errada. A escolha entre os órgãos estaduais não existe, o licenciamento é do Ibama."
+  }
+ },
+ "oab-45-37": {
+  "resumo": "Há condição suspensiva implementada, e Marina pode exigir a compra.",
+  "fundamento": [
+   "Código Civil, arts. 121 e 125"
+  ],
+  "alts": {
+   "A": "Errada. Encargo é obrigação imposta em liberalidade, o que não ocorre num contrato de compra e venda.",
+   "B": "Errada. Termo é evento futuro e certo, o rendimento das ações é incerto, logo é condição.",
+   "C": "Certa. A compra dependia de evento futuro e incerto (rendimento acima de 10%), uma condição suspensiva. Ela se realizou, e Marina pode exigir.",
+   "D": "Errada. Não é puramente potestativa, pois o rendimento das ações não depende da vontade de Dagoberto."
+  }
+ },
+ "oab-45-38": {
+  "resumo": "Os herdeiros do devedor solidário falecido respondem apenas por sua cota hereditária se a obrigação for divisível.",
+  "fundamento": [
+   "Código Civil, art. 276"
+  ],
+  "alts": {
+   "A": "Errada. Os herdeiros não respondem pela dívida toda, só pela cota proporcional ao quinhão.",
+   "B": "Errada. A obrigação é transmitida aos herdeiros, nos limites da herança.",
+   "C": "Errada. Cada herdeiro responde pela parte correspondente ao seu quinhão, não individualmente pela dívida do falecido inteira.",
+   "D": "Certa. Pelo Código Civil, os herdeiros de devedor solidário falecido só respondem pela quota correspondente ao seu quinhão hereditário, salvo se a obrigação for indivisível."
+  }
+ },
+ "oab-45-39": {
+  "resumo": "É possível cumular dano estético e dano moral.",
+  "fundamento": [
+   "Súmula 387 do STJ",
+   "Súmula 54 do STJ"
+  ],
+  "alts": {
+   "A": "Certa. A Súmula 387 do STJ admite a cumulação das indenizações por dano estético e dano moral.",
+   "B": "Errada. Pessoas próximas à vítima também podem pedir indenização por dano moral reflexo, segundo a jurisprudência.",
+   "C": "Errada. No transporte gratuito por cortesia, a responsabilidade não é objetiva.",
+   "D": "Errada. Os juros moratórios fluem do evento danoso, segundo a Súmula 54 do STJ."
+  }
+ },
+ "oab-45-40": {
+  "resumo": "A doação é válida, e a dispensa de colação pode ser feita por testamento.",
+  "fundamento": [
+   "Código Civil, arts. 2.005 e 2.006"
+  ],
+  "alts": {
+   "A": "Certa. A doação a descendente é válida e é adiantamento de legítima. A dispensa de colação pode ser outorgada em testamento ou no próprio título, desde que saia da parte disponível.",
+   "B": "Errada. A dispensa também pode ser feita em testamento.",
+   "C": "Errada. A doação a descendente não exige consentimento dos demais, ela é válida.",
+   "D": "Errada. Não é anulável por falta de consentimento dos demais descendentes, que a lei não exige."
+  }
+ },
+ "oab-45-41": {
+  "resumo": "A farmácia tratou e repassou dado sensível de saúde sem consentimento, violando a LGPD e sujeitando-se a sanções.",
+  "fundamento": [
+   "Lei 13.709/2018 (LGPD), art. 5º, II",
+   "LGPD, art. 11",
+   "LGPD, art. 42",
+   "LGPD, art. 52"
+  ],
+  "alts": {
+   "A": "Errada. Dados de compras de medicamentos revelam informação de saúde, que é dado pessoal sensível. A execução de contrato não autoriza, por si só, repassá-los à operadora para fins de benefícios e otimização de serviços.",
+   "B": "Certa. Histórico de medicamentos é dado sensível (LGPD, art. 5º, II) e seu compartilhamento exige base legal do art. 11, em regra o consentimento específico. Sem ele, o agente responde por sanções administrativas e pode ser obrigado a eliminar os dados.",
+   "C": "Errada. O legítimo interesse não é base legal para tratar dado pessoal sensível, cujas hipóteses são as do art. 11 da LGPD. Por isso o argumento da operadora não legitima o compartilhamento.",
+   "D": "Errada. A farmácia, que realizou o tratamento e o compartilhamento ilícito, pode sim ser responsabilizada. A LGPD prevê responsabilidade do agente que causa dano pelo tratamento irregular, inclusive solidária entre controladores envolvidos."
+  }
+ },
+ "oab-45-42": {
+  "resumo": "Servidão não aparente não pode ser adquirida por usucapião e, sem registro, não se constitui.",
+  "fundamento": [
+   "Código Civil, art. 1.378",
+   "Código Civil, art. 1.379"
+  ],
+  "alts": {
+   "A": "Errada. O prazo de cinco anos não existe para servidões. O Código Civil prevê usucapião de servidão apenas aparente, em dez anos (com título e boa-fé) ou vinte anos (sem título).",
+   "B": "Errada. A usucapião de servidão exige que ela seja aparente. Como os canos são subterrâneos e invisíveis, o prazo de dez anos e o uso incontestado não bastam.",
+   "C": "Errada. O uso por 15 anos não é mera detenção tolerada, e a solução não passa por esperar vinte anos. Esse prazo é o da usucapião de servidão aparente sem título, hipótese que não se aplica a servidão invisível.",
+   "D": "Certa. A servidão se constitui por declaração expressa e registro no Cartório de Imóveis (art. 1.378), e a usucapião do art. 1.379 só alcança servidão aparente. Sendo a tubulação subterrânea e não registrada, Ruth não adquiriu a servidão."
+  }
+ },
+ "oab-45-43": {
+  "resumo": "Paulo tem 17 anos e viaja dentro do país acompanhado da mãe, hipótese em que o ECA não exige autorização do pai nem do juiz.",
+  "fundamento": [
+   "ECA (Lei 8.069/1990), art. 83",
+   "ECA, art. 84"
+  ],
+  "alts": {
+   "A": "Errada. O alvará judicial é exigido para viagem de criança ou adolescente desacompanhado dos pais ou responsável. Aqui Paulo viajará com a própria mãe, que detém a guarda.",
+   "B": "Errada. A oposição do pai não depende do tipo de guarda. Para viagem nacional acompanhada de um dos genitores, o ECA nem exige anuência do outro.",
+   "C": "Errada. A autorização do outro genitor é exigida em hipóteses de viagem ao exterior (ECA, art. 84), não em viagem dentro do território nacional com a mãe.",
+   "D": "Certa. A exigência de autorização do art. 83 do ECA se dirige a quem viaja desacompanhado dos pais ou responsável, e é mais restrita ainda em viagem nacional. Maria, guardiã, acompanha o filho, então não precisa de anuência do pai nem de alvará."
+  }
+ },
+ "oab-45-44": {
+  "resumo": "Quando o advogado é indicado em ato formal com a autoridade judiciária presente, dispensa-se a procuração, e o juiz errou ao excluí-lo.",
+  "fundamento": [
+   "ECA (Lei 8.069/1990), art. 207, §§ 1º a 3º"
+  ],
+  "alts": {
+   "A": "Errada. O juiz errou, mas a solução não é adiar a audiência para juntar procuração. O ECA dispensa a outorga de mandato nessa situação, então não há prazo a conceder.",
+   "B": "Errada. O adolescente não estava indefeso: tinha advogado indicado e confirmado perante o juiz. A nomeação de defensor só é cabível quando o adolescente não tem defensor, e ele tem o direito de constituir outro de sua preferência.",
+   "C": "Certa. O art. 207, § 3º, do ECA dispensa a procuração quando o defensor foi indicado em ato formal com a presença da autoridade judiciária, como ocorreu na audiência. Logo, a exclusão do advogado e a nomeação da Defensoria contra a vontade do adolescente e da mãe foram indevidas.",
+   "D": "Errada. Não há infração disciplinar nem motivo para oficiar à OAB. O advogado indicado em ato formal perante o juiz pode atuar sem procuração, nos termos do ECA."
+  }
+ },
+ "oab-45-45": {
+  "resumo": "Contrato de adesão com cláusulas omissas ou ambíguas se interpreta em favor do consumidor, e a cobrança retroativa sem previsão pode ser contestada.",
+  "fundamento": [
+   "Código de Defesa do Consumidor, art. 47",
+   "CDC, art. 6º, III",
+   "CDC, art. 46"
+  ],
+  "alts": {
+   "A": "Errada. O fato de o contrato ser escrito e aceito não impede o consumidor de contestar cobrança não prevista. O CDC protege o aderente e exige informação clara sobre o que será cobrado.",
+   "B": "Certa. O CDC manda interpretar de modo mais favorável ao consumidor as cláusulas contratuais (art. 47), e o contrato de adesão não previa o ajuste retroativo nem explicou seu cálculo, o que viola o direito à informação. Por isso a cobrança pode ser questionada.",
+   "C": "Errada. A alternativa admite a cobrança retroativa nos termos pactuados, mas o contrato não previu esse ajuste. Assim, não há como cobrar nesses termos sem violar o dever de informação e a interpretação favorável ao consumidor.",
+   "D": "Errada. Mesmo em serviço essencial, a interrupção por inadimplemento exige aviso prévio ao usuário (Lei 8.987/1995, art. 6º, § 3º). Além disso, cobrar valor sem previsão contratual não justifica o corte imediato."
+  }
+ },
+ "oab-45-46": {
+  "resumo": "O fabricante responde objetivamente por dano causado por produto defeituoso, bastando o nexo entre defeito e dano.",
+  "fundamento": [
+   "Código de Defesa do Consumidor, art. 12",
+   "CDC, art. 12, § 3º"
+  ],
+  "alts": {
+   "A": "Errada. O defeito de fabricação foi constatado, e o CDC não admite escusa genérica de que todo produto elétrico traz risco. Produto que causa incêndio por falha de fabricação é defeituoso e gera responsabilidade.",
+   "B": "Errada. O ônus de provar que não houve defeito, ou que a culpa foi exclusivamente do consumidor, é do fornecedor (art. 12, § 3º). Maria não precisa provar que não usou o produto de modo inadequado.",
+   "C": "Errada. O CDC não exige que a consumidora prove ter seguido o manual ou que sua instalação elétrica era adequada. Essas questões são, no máximo, matéria de defesa do fabricante.",
+   "D": "Certa. A responsabilidade do fabricante por fato do produto é objetiva (art. 12 do CDC): independe de culpa e exige apenas defeito, dano e nexo causal. Com a falha de fabricação comprovada, ele responde pelos danos."
+  }
+ },
+ "oab-45-47": {
+  "resumo": "Sócio da devedora e credor cujo crédito não é alterado pelo plano não votam na assembleia de credores.",
+  "fundamento": [
+   "Lei 11.101/2005, art. 39, § 1º",
+   "Lei 11.101/2005, art. 45, § 3º"
+  ],
+  "alts": {
+   "A": "Errada. Afonso Fundão, sendo sócio da recuperanda, não tem direito a voto. Só Viana & Cia. também ficaria de fora, pelo motivo correto exposto adiante, de modo que ninguém vota.",
+   "B": "Certa. O sócio da devedora não tem direito a voto (art. 39, § 1º). O credor cujo valor e condições originais de pagamento não são alterados pelo plano também não vota (art. 45, § 3º). Assim, nenhum dos dois vota.",
+   "C": "Errada. Afonso, como sócio da recuperanda, é impedido de votar, e Viana não vota porque o plano não altera seu crédito. A classificação como subordinado ou quirografário não os habilita.",
+   "D": "Errada. Viana & Cia. não pode votar justamente porque o plano não altera o valor ou as condições de pagamento do seu crédito. Embora Afonso realmente não vote por ser sócio, a conclusão de que só Viana vota está incorreta."
+  }
+ },
+ "oab-45-48": {
+  "resumo": "A vedação do Código Civil atinge apenas cônjuges casados em comunhão universal ou separação obrigatória; em comunhão parcial a sociedade é possível.",
+  "fundamento": [
+   "Código Civil, art. 977"
+  ],
+  "alts": {
+   "A": "Errada. A conclusão de que é possível está certa, mas o critério legal não é a natureza simples da sociedade. O art. 977 do Código Civil trata o regime de bens do casamento como o fator decisivo.",
+   "B": "Errada. O art. 977 não proíbe a sociedade entre cônjuges e filhos em qualquer regime. A vedação alcança só os casados em comunhão universal ou separação obrigatória.",
+   "C": "Certa. O art. 977 do Código Civil permite aos cônjuges contratar sociedade, entre si ou com terceiros, desde que não casados em comunhão universal de bens ou separação obrigatória. Pedro e Vitória são casados em comunhão parcial, então a sociedade com os filhos é possível.",
+   "D": "Errada. A regra não exige separação absoluta. O Código Civil veda apenas a sociedade entre cônjuges casados em comunhão universal ou em separação obrigatória, o que não é o caso."
+  }
+ },
+ "oab-45-49": {
+  "resumo": "Na alienação fiduciária, o credor pode vender o bem a terceiros sem leilão, avaliação ou medida judicial, salvo cláusula em contrário.",
+  "fundamento": [
+   "Decreto-Lei 911/1969, art. 2º"
+  ],
+  "alts": {
+   "A": "Certa. O art. 2º do Decreto-Lei 911/1969 autoriza o proprietário fiduciário, em caso de mora, a vender a coisa a terceiros independentemente de leilão, hasta pública, avaliação prévia ou outra medida judicial ou extrajudicial, salvo disposição contratual em contrário. A mora foi comprovada por carta registrada.",
+   "B": "Errada. Não é necessário ajuizar ação declaratória da mora nem obter alvará judicial. A mora já foi comprovada por carta registrada com aviso de recebimento.",
+   "C": "Errada. A venda extrajudicial não depende de interpelação com prazo improrrogável de 15 dias. A comprovação da mora por carta registrada basta.",
+   "D": "Errada. O credor fiduciário não está obrigado a executar por quantia certa nem a pedir tutela de evidência. Ele pode vender o bem diretamente, nos termos do Decreto-Lei 911/1969."
+  }
+ },
+ "oab-45-50": {
+  "resumo": "Na renovatória, o locatário pode, em réplica, aceitar as condições mais vantajosas oferecidas por terceiro e assim obter a renovação.",
+  "fundamento": [
+   "Lei 8.245/1991 (Lei de Locações), art. 72"
+  ],
+  "alts": {
+   "A": "Errada. A Lei de Locações permite que o locador, na contestação, alegue que o terceiro fez proposta melhor, e esse é um meio de defesa expressamente previsto. A renovação compulsória não impede essa defesa.",
+   "B": "Errada. A proposta de terceiro deve vir acompanhada de prova formal, e documento particular, para valer, exige assinatura do proponente e de duas testemunhas. A afirmação de que a autenticação da assinatura dispensaria as testemunhas não é a regra da lei.",
+   "C": "Certa. A lei de locações permite ao locatário, na réplica, aceitar as condições oferecidas pelo terceiro, o que afasta a defesa do locador e viabiliza a renovação pretendida.",
+   "D": "Errada. A lei trata o ramo de negócio do terceiro como requisito da proposta, e a regra sobre ser ou não o mesmo do locatário não é livre como afirma a alternativa. O prazo de três anos de exploração se refere ao locatário, não ao proponente."
+  }
+ },
+ "oab-45-51": {
+  "resumo": "A decisão interlocutória que concede tutela provisória desafia agravo de instrumento.",
+  "fundamento": [
+   "CPC, art. 1.015, I"
+  ],
+  "alts": {
+   "A": "Errada. Há recurso imediato. O CPC lista expressamente as decisões sobre tutelas provisórias entre as passíveis de agravo de instrumento.",
+   "B": "Certa. A decisão que defere tutela provisória de urgência é interlocutória, e o art. 1.015, I, do CPC prevê agravo de instrumento contra decisões que versem sobre tutelas provisórias.",
+   "C": "Errada. Quando concedida na petição inicial, a tutela provisória não encerra o processo, então não é sentença. Contra sentença caberia apelação, que não é o caso.",
+   "D": "Errada. A decisão é interlocutória, mas contra ela cabe agravo de instrumento, e não apelação. A apelação é o recurso cabível contra sentença."
+  }
+ },
+ "oab-45-52": {
+  "resumo": "A reconvenção pode ser proposta contra o autor e contra terceiro, como o fiador.",
+  "fundamento": [
+   "CPC, art. 343, §§ 1º a 4º e § 6º"
+  ],
+  "alts": {
+   "A": "Errada. Pelo CPC, a desistência da ação ou a extinção sem resolução do mérito não impede o prosseguimento da reconvenção (art. 343, § 2º).",
+   "B": "Errada. Na reconvenção, o autor é intimado na pessoa de seu advogado para responder em 15 dias, e não citado pessoalmente (art. 343, § 1º).",
+   "C": "Certa. O art. 343, § 3º, do CPC admite reconvenção proposta contra o autor e terceiro, de modo que Marcelo, o fiador, pode ser incluído mesmo sem ter sido parte do processo originário.",
+   "D": "Errada. O réu pode propor reconvenção independentemente de oferecer contestação (art. 343, § 6º). A contestação não é condição para reconvir."
+  }
+ },
+ "oab-45-53": {
+  "resumo": "No cumprimento de sentença de alimentos, é possível o desconto em folha de vencidas e vincendas até 50% dos ganhos líquidos.",
+  "fundamento": [
+   "CPC, art. 529, § 3º",
+   "CPC, art. 528"
+  ],
+  "alts": {
+   "A": "Errada. Só justificativa de absoluta impossibilidade de pagar é aceita, e comprovar capacidade de pagar parte da dívida não justifica o inadimplemento total (CPC, art. 528, § 2º).",
+   "B": "Errada. A prisão civil decretada no cumprimento de sentença de alimentos não exime o devedor do pagamento das prestações vencidas e vincendas.",
+   "C": "Errada. A prisão civil se refere ao débito de até as três prestações anteriores ao ajuizamento da execução e às que vencerem no curso do processo, e não a cinco prestações (CPC, art. 528, § 7º).",
+   "D": "Certa. O art. 529, § 3º, do CPC permite descontar de forma parcelada o débito atrasado dos rendimentos do executado, desde que, somado à prestação atual, não passe de 50% de seus ganhos líquidos. Leonardo é servidor público, o que facilita o desconto em folha."
+  }
+ },
+ "oab-45-54": {
+  "resumo": "Havendo herdeiros capazes e consenso, o inventário pode ser feito em cartório por escritura pública, com assistência de advogado.",
+  "fundamento": [
+   "CPC, art. 610, §§ 1º e 2º",
+   "Lei 11.441/2007"
+  ],
+  "alts": {
+   "A": "Certa. Se todos os herdeiros são capazes e concordes, o inventário e a partilha podem ser feitos por escritura pública, e o tabelião só a lavra se as partes estiverem assistidas por advogado ou defensor público (CPC, art. 610, §§ 1º e 2º).",
+   "B": "Errada. A escritura exige advogado, mas não há intervenção do Ministério Público no inventário extrajudicial quando todos são capazes e concordes.",
+   "C": "Errada. A via judicial não é obrigatória. Havendo consenso e herdeiros capazes, a lei permite a via extrajudicial, mais rápida.",
+   "D": "Errada. A assistência de advogado ou defensor público é obrigatória para a lavratura da escritura, mesmo havendo acordo sobre a partilha."
+  }
+ },
+ "oab-45-55": {
+  "resumo": "O prazo para impugnação ao cumprimento de sentença começa após o fim do prazo de pagamento voluntário, sem nova intimação.",
+  "fundamento": [
+   "CPC, art. 523",
+   "CPC, art. 525"
+  ],
+  "alts": {
+   "A": "Errada. O CPC dispensa nova intimação para a impugnação. Alex já foi intimado para pagar, e o prazo de impugnação corre automaticamente depois disso.",
+   "B": "Certa. Transcorrido o prazo do art. 523 sem pagamento, inicia-se o prazo de 15 dias para impugnar nos próprios autos, independentemente de penhora ou nova intimação (art. 525).",
+   "C": "Errada. Há prazo específico de 15 dias, e a impugnação é apresentada nos próprios autos, não em autos apartados. A ampla defesa não afasta prazos legais.",
+   "D": "Errada. A ordem é inversa: primeiro o executado é intimado para pagar, e só depois de transcorrido o prazo de pagamento começa o prazo para impugnar."
+  }
+ },
+ "oab-45-56": {
+  "resumo": "Há coisa julgada quando se repete ação já decidida por sentença de mérito transitada em julgado, com mesmas partes, causa de pedir e pedido.",
+  "fundamento": [
+   "CPC, art. 337, §§ 1º, 2º e 4º",
+   "CPC, art. 502"
+  ],
+  "alts": {
+   "A": "Errada. A conexão ocorre quando duas ações têm pedido ou causa de pedir em comum e basta reuni-las para julgamento conjunto. Aqui a ação anterior já foi julgada e transitou em julgado, caso de coisa julgada.",
+   "B": "Errada. A litispendência exige que a ação idêntica ainda esteja em curso, o que não ocorre, pois a primeira já transitou em julgado.",
+   "C": "Errada. A perempção decorre de extinção por abandono repetido pelo autor, o que não é o caso, pois a primeira ação foi julgada improcedente quanto ao mérito.",
+   "D": "Certa. Há coisa julgada quando se repete ação que já foi decidida por decisão de mérito transitada em julgado, com as mesmas partes, causa de pedir e pedido (art. 337, § 4º). Por isso a nova ação de Joana deve ser extinta."
+  }
+ },
+ "oab-45-57": {
+  "resumo": "Crime em aeronave privada brasileira em território estrangeiro fica sujeito à lei brasileira se não for julgado no exterior.",
+  "fundamento": [
+   "Código Penal, art. 7º, II, c, e § 2º"
+  ],
+  "alts": {
+   "A": "Errada. A extraterritorialidade aqui é condicionada, e não incondicional. A aplicação da lei brasileira depende de requisitos legais, como não ter sido o agente julgado no estrangeiro.",
+   "B": "Errada. A teoria da ubiquidade se refere ao lugar do crime (art. 6º do Código Penal), e não ao tempo, que segue a teoria da atividade. A alternativa também erra ao afirmar sujeição simultânea necessária às duas leis.",
+   "C": "Errada. A lei penal brasileira alcança o fato, em extraterritorialidade condicionada. A alternativa nega isso ao afirmar sujeição exclusiva à lei estrangeira.",
+   "D": "Certa. O art. 7º, II, c, do Código Penal aplica a lei brasileira a crime em aeronave brasileira de propriedade privada, quando em território estrangeiro e aí não seja julgado. Trata-se de extraterritorialidade condicionada, dependente das condições do § 2º."
+  }
+ },
+ "oab-45-58": {
+  "resumo": "Pelo princípio da especialidade, a lesão corporal culposa no trânsito é crime próprio do Código de Trânsito, que absorve a falta de habilitação.",
+  "fundamento": [
+   "Lei 9.503/1997 (CTB), art. 303",
+   "CTB, art. 309"
+  ],
+  "alts": {
+   "A": "Errada. A consunção ocorre quando o crime-meio é absorvido pelo crime-fim. A conduta de Júnior não é tentativa de homicídio culposo, pois não há tentativa em crime culposo.",
+   "B": "Errada. A subsidiariedade não leva à lesão corporal grave do Código Penal, pois o fato é culposo e há tipo específico no CTB. A lesão dolosa exigiria vontade que não houve.",
+   "C": "Certa. A lesão corporal culposa na direção de veículo automotor tem tipo próprio no CTB (art. 303), que prevalece sobre a lesão culposa genérica do Código Penal pela especialidade. A falta de habilitação, como perigo concreto, fica absorvida.",
+   "D": "Errada. A alternatividade se relaciona aos tipos mistos alternativos, em que várias condutas do mesmo tipo configuram crime único. Não é o caso de escolher entre dirigir sem habilitação ou lesão culposa."
+  }
+ },
+ "oab-45-59": {
+  "resumo": "João desistiu voluntariamente do furto, mas já havia consumado a violação de domicílio ao entrar na casa contra a vontade do morador.",
+  "fundamento": [
+   "Código Penal, art. 15",
+   "Código Penal, art. 150"
+  ],
+  "alts": {
+   "A": "Errada. Para haver tentativa não é necessário exaurir a conduta. A tentativa exige início da execução e resultado não alcançado por circunstâncias alheias à vontade, o que não ocorreu aqui, pois João desistiu.",
+   "B": "Errada. Não há tentativa de furto, porque João interrompeu a execução por vontade própria. Isso configura desistência voluntária (art. 15 do Código Penal), que afasta a tentativa.",
+   "C": "Errada. Não houve tentativa imperfeita nem circunstância alheia à vontade: o crime não se consumou porque João desistiu por vontade própria.",
+   "D": "Certa. João entrou, contra a vontade de quem de direito, em compartimento habitado de casa alheia, o que consuma o crime do art. 150 do Código Penal. A desistência voluntária só exclui o furto, não a violação de domicílio já consumada."
+  }
+ },
+ "oab-45-60": {
+  "resumo": "Extorsão mediante sequestro é crime permanente, e a lei penal mais grave aplica-se se entrou em vigor antes de cessar a permanência.",
+  "fundamento": [
+   "Súmula 711 do STF",
+   "Código Penal, art. 159"
+  ],
+  "alts": {
+   "A": "Errada. A retroatividade da lei penal é a da lei mais benéfica. Para crime permanente, a lei posterior mais grave pode ser aplicada se vigorar antes de cessar a permanência.",
+   "B": "Errada. A alternatividade não é o fundamento aqui, e a alternativa não corresponde ao raciocínio adequado do caso. O fundamento é a permanência do crime.",
+   "C": "Certa. A extorsão mediante sequestro é crime permanente. Pela Súmula 711 do STF, a lei mais grave aplica-se se sua vigência é anterior ao fim da permanência, e a nova lei entrou em vigor no terceiro dia, com o sequestro ainda em curso. O rótulo da alternativa, continuidade, é impreciso, mas é a única que conclui pela aplicação corretamente.",
+   "D": "Errada. A ubiquidade diz respeito ao lugar do crime, e não à aplicação de lei no tempo. A nova lei é aplicável ao caso."
+  }
+ },
+ "oab-45-61": {
+  "resumo": "Pedro agiu em erro de tipo invencível, que exclui dolo e culpa, e por isso não praticou crime.",
+  "fundamento": [
+   "Código Penal, art. 20, caput"
+  ],
+  "alts": {
+   "A": "Certa. Pedro não tinha como saber que Maria estava viva, pois houve encenação com documentos falsificados. O erro de tipo invencível exclui dolo e culpa (art. 20, caput), então não há crime.",
+   "B": "Errada. O vilipêndio a cadáver só existe na forma dolosa e, de todo modo, Pedro agiu sem dolo nem culpa, em erro invencível.",
+   "C": "Errada. Não há homicídio culposo, pois o erro era invencível e, portanto, não houve falta de dever de cuidado por parte de Pedro.",
+   "D": "Errada. Pedro não teve dolo de matar. O erro de tipo invencível afasta o dolo, e a qualificadora seria irrelevante."
+  }
+ },
+ "oab-45-62": {
+  "resumo": "Bernardo agiu sob inexigibilidade de conduta diversa, causa de exclusão da culpabilidade, e fica isento de pena.",
+  "fundamento": [
+   "Código Penal, art. 22 (por analogia, quanto à exculpação)"
+  ],
+  "alts": {
+   "A": "Errada. O exercício regular de direito não abrange subtrair dinheiro do banco, mesmo para pagar resgate. Não há direito que autorize o furto.",
+   "B": "Certa. Diante da ameaça à vida do filho, não se podia exigir de Bernardo conduta diversa, o que exclui a culpabilidade por inexigibilidade de conduta diversa. Por isso ele fica isento de pena, embora o fato seja típico e ilícito.",
+   "C": "Errada. A legítima defesa exige repulsa a agressão injusta contra o agressor, e Bernardo subtraiu bem de terceiro inocente, o banco. Logo, não se configura.",
+   "D": "Errada. Embora o furto possa ter se consumado, a culpabilidade está excluída. Por isso Bernardo não responde pelo crime."
+  }
+ },
+ "oab-45-63": {
+  "resumo": "A incompetência absoluta, no caso da Justiça Federal, pode ser alegada em habeas corpus mesmo após o trânsito em julgado, anulando os atos decisórios.",
+  "fundamento": [
+   "Constituição Federal, art. 109, V",
+   "CPP, arts. 564, I, e 567"
+  ],
+  "alts": {
+   "A": "Errada. O trânsito em julgado não impede alegar nulidade por incompetência absoluta em habeas corpus, e a revisão criminal não é a única via.",
+   "B": "Errada. A incompetência do juízo anula somente os atos decisórios, conforme o CPP (art. 567), e não todos os atos, como a busca e apreensão e outros atos instrutórios, que podem ser ratificados.",
+   "C": "Certa. A divulgação de material de abuso sexual infantil acessível no exterior atrai a competência da Justiça Federal (CF, art. 109, V), então a Vara estadual era absolutamente incompetente. Cabe habeas corpus para anular a sentença e os atos decisórios posteriores, nos termos do art. 567 do CPP.",
+   "D": "Errada. O uso fortuito de prova encontrada durante diligência regular, sobre fato diverso, é admitido, e o mandado de segurança não é a via adequada. O vício relevante aqui é a incompetência absoluta."
+  }
+ },
+ "oab-45-64": {
+  "resumo": "Contra decisão do juízo da execução cabe agravo em execução, em 5 dias, sem prejuízo de habeas corpus.",
+  "fundamento": [
+   "LEP (Lei 7.210/1984), art. 197",
+   "Súmula 700 do STF"
+  ],
+  "alts": {
+   "A": "Certa. Contra as decisões do juiz da execução penal cabe agravo (LEP, art. 197), no prazo de cinco dias (Súmula 700 do STF). Como a decisão negou direito sem fundamentação, o habeas corpus também pode ser impetrado, sem prejuízo do recurso.",
+   "B": "Errada. A apelação é recurso contra sentença. Decisão do juízo da execução desafia agravo em execução.",
+   "C": "Errada. O agravo é correto, mas não se exige que o habeas corpus seja usado só se não houver recurso. Ele pode ser impetrado sem prejuízo do agravo.",
+   "D": "Errada. O recurso em sentido estrito não é o cabível na execução penal, que tem recurso próprio, o agravo."
+  }
+ },
+ "oab-45-65": {
+  "resumo": "A injúria simples é de ação penal privada, então o Ministério Público não tem legitimidade para denunciar.",
+  "fundamento": [
+   "Código Penal, art. 145"
+  ],
+  "alts": {
+   "A": "Errada. Violência doméstica não torna a injúria simples ação pública incondicionada. A regra geral dos crimes contra a honra é a ação penal privada.",
+   "B": "Certa. Nos crimes contra a honra, em regra, somente se procede mediante queixa (CP, art. 145). Como a injúria foi simples, a defesa deve alegar a ilegitimidade do Ministério Público para a ação.",
+   "C": "Errada. A injúria simples não é de ação pública condicionada à representação. E uma conversa informal com uma promotora não substituiria queixa-crime.",
+   "D": "Errada. A premissa de ação pública condicionada está errada, pois a injúria é de ação privada, e a questão é a legitimidade do Ministério Público, não o modo de representar."
+  }
+ },
+ "oab-45-66": {
+  "resumo": "A criança vítima de violência doméstica pode requerer medidas protetivas com base na lei específica para crianças e adolescentes.",
+  "fundamento": [
+   "Lei 14.344/2022"
+  ],
+  "alts": {
+   "A": "Errada. Há regramento específico de proteção, a Lei 14.344/2022, que cria medidas protetivas de urgência. Não é preciso se limitar às cautelares do CPP.",
+   "B": "Errada. Não se exige destituição prévia de guarda no cível. Joaquim, representado pela mãe, tem legitimidade para pedir proteção no âmbito criminal.",
+   "C": "Certa. A Lei 14.344/2022 trata da prevenção e enfrentamento da violência doméstica e familiar contra criança e adolescente e prevê medidas protetivas de urgência, como proibição de contato e aproximação do agressor.",
+   "D": "Errada. Não é necessário recorrer à analogia com a Lei Maria da Penha, pois existe lei específica para crianças e adolescentes, a Lei 14.344/2022."
+  }
+ },
+ "oab-45-67": {
+  "resumo": "A quebra da cadeia de custódia compromete a confiabilidade da prova do nexo causal, já que não se sabe qual alimento causou a morte.",
+  "fundamento": [
+   "CPP, art. 158-A"
+  ],
+  "alts": {
+   "A": "Errada. A necropsia apenas apontou a causa da morte, a substância alergênica, e a quebra de custódia atingiu os alimentos, não o laudo cadavérico.",
+   "B": "Certa. Os alimentos foram recolhidos juntos e a perícia não distinguiu se a contaminação foi na cozinha ou na coleta, e não é mais possível repetir o exame. Isso retira a confiabilidade da prova de que o pastel de Caim causou a morte, ou seja, do nexo de causalidade.",
+   "C": "Errada. A quebra da cadeia de custódia não gera nulidade absoluta de todo o processo nem de todas as provas. Ela afeta a confiabilidade da prova específica.",
+   "D": "Errada. Não há desentranhamento automático por quebra da cadeia de custódia. O efeito principal é a perda de confiabilidade da prova, com reflexo no nexo causal."
+  }
+ },
+ "oab-45-68": {
+  "resumo": "O pedido de desaforamento do júri é o meio de levar o julgamento a outra comarca por segurança do réu ou ordem pública.",
+  "fundamento": [
+   "CPP, art. 427"
+  ],
+  "alts": {
+   "A": "Errada. O incidente de deslocamento de competência para a Justiça Federal é para graves violações de direitos humanos, e o aborto não se enquadra, nem é o meio para mudar a comarca.",
+   "B": "Errada. A revisão criminal é cabível contra sentença condenatória transitada em julgado, o que não ocorreu aqui. O julgamento sequer foi realizado.",
+   "C": "Errada. A exceção de incompetência territorial discute o foro competente, mas aqui a competência é da comarca e o pedido é para mudá-la por motivo de segurança.",
+   "D": "Certa. O art. 427 do CPP permite o desaforamento para outra comarca, a requerimento do acusado, quando o interesse da ordem pública o reclamar, houver dúvida sobre a imparcialidade do júri ou sobre a segurança pessoal do acusado. As ameaças contra Flávia se enquadram."
+  }
+ },
+ "oab-45-69": {
+  "resumo": "Joana ainda estava no período de graça e não precisa de carência para benefício por acidente, então pode obter a aposentadoria por incapacidade permanente.",
+  "fundamento": [
+   "Lei 8.213/1991, art. 15, II",
+   "Lei 8.213/1991, art. 26, II",
+   "Lei 8.213/1991, art. 42"
+  ],
+  "alts": {
+   "A": "Certa. Mesmo demitida por justa causa, Joana mantém a qualidade de segurada por 12 meses após cessar o trabalho (período de graça, art. 15, II). O acidente ocorreu seis meses depois e dispensa carência (art. 26, II), então ela tem direito à aposentadoria por incapacidade permanente.",
+   "B": "Errada. A justa causa não elimina a qualidade de segurada nem impede benefícios previdenciários. A perda do emprego, por qualquer motivo, não retira o direito.",
+   "C": "Errada. Não é necessário ter recolhido como facultativa. O direito decorre da qualidade de segurada mantida pelo período de graça.",
+   "D": "Errada. O período de graça aplicável é de 12 meses, e não de três, então o acidente seis meses depois está dentro do prazo."
+  }
+ },
+ "oab-45-70": {
+  "resumo": "O acidente de trabalho típico garante ao segurado estabilidade de 12 meses após a cessação do auxílio por incapacidade temporária acidentário.",
+  "fundamento": [
+   "Lei 8.213/1991, art. 118",
+   "Lei 8.213/1991, art. 21, IV"
+  ],
+  "alts": {
+   "A": "Errada. Sílvia se recuperou plenamente, então não há incapacidade permanente que justifique aposentadoria.",
+   "B": "Errada. O auxílio-acidente exige sequela permanente que reduza a capacidade para o trabalho. Como ela se recuperou plenamente, não tem direito.",
+   "C": "Errada. Os salários não continuam durante todo o afastamento. Após os primeiros dias pagos pelo empregador, o afastamento é coberto pelo benefício previdenciário do INSS.",
+   "D": "Certa. O acidente ocorreu a serviço do empregador, o que configura acidente de trabalho. O art. 118 da Lei 8.213/1991 garante ao segurado estabilidade de 12 meses após a cessação do auxílio por incapacidade temporária acidentário."
+  }
+ },
+ "oab-45-71": {
+  "resumo": "A CLT permite teletrabalho para estagiários e aprendizes.",
+  "fundamento": [
+   "CLT, art. 75-B, § 6º"
+  ],
+  "alts": {
+   "A": "Certa. A CLT, no art. 75-B, § 6º, permite o regime de teletrabalho ou trabalho remoto para estagiários e aprendizes, observadas as leis específicas.",
+   "B": "Errada. Não há vedação ao teletrabalho de estagiários. A CLT o permite expressamente.",
+   "C": "Errada. Aprendizes também podem ser contratados em teletrabalho, não havendo restrição por serem de contrato especial.",
+   "D": "Errada. A lei não condiciona o teletrabalho de aprendizes e estagiários à autorização dos pais. Aos 18 anos, aliás, já são maiores."
+  }
+ },
+ "oab-45-72": {
+  "resumo": "O atraso na entrega dos documentos de FGTS e seguro-desemprego gera multa equivalente ao salário do empregado.",
+  "fundamento": [
+   "CLT, art. 477, §§ 6º e 8º"
+  ],
+  "alts": {
+   "A": "Errada. A multa decorre do atraso na entrega dos documentos ou pagamento fora do prazo, independentemente de prejuízo comprovado. O depósito no prazo não afasta o atraso na entrega dos documentos.",
+   "B": "Errada. A multa de 50% remete ao art. 467 da CLT, que trata de verbas rescisórias incontroversas não pagas na audiência. Não é a penalidade desta situação.",
+   "C": "Errada. A CLT não prevê pagamento em dobro das verbas por esse atraso. A penalidade é multa em valor equivalente ao salário.",
+   "D": "Certa. O art. 477 da CLT exige a entrega dos documentos de comunicação da dispensa e o pagamento no prazo, e o § 8º prevê multa equivalente ao salário do empregado em favor dele em caso de atraso. Como os documentos foram entregues 60 dias depois, a multa é devida."
+  }
+ },
+ "oab-45-73": {
+  "resumo": "A empresa deve pagar o adicional de insalubridade à gestante realocada, compensando o valor nas contribuições previdenciárias.",
+  "fundamento": [
+   "CLT, art. 394-A, § 2º"
+  ],
+  "alts": {
+   "A": "Errada. A CLT garante o adicional de insalubridade à gestante afastada de atividade insalubre durante a gestação, e a alternativa erra ao afirmar que ele cessa pelo fato de não haver mais exposição.",
+   "B": "Errada. A empresa deve pagar o adicional mesmo com a transferência, sendo irrelevante que a mudança tenha sido necessária.",
+   "C": "Errada. A CLT não prevê pagamento pela metade do adicional. O valor é integral enquanto a gestante estiver afastada do ambiente insalubre.",
+   "D": "Certa. O art. 394-A, § 2º, da CLT determina que a empresa pague o adicional de insalubridade à gestante ou lactante afastada e se compense por ocasião do recolhimento das contribuições previdenciárias. A mudança de setor não retira o direito."
+  }
+ },
+ "oab-45-74": {
+  "resumo": "Para jornada de até 6 horas, o intervalo é de 15 minutos, então Luana nada tem a receber.",
+  "fundamento": [
+   "CLT, art. 71, § 1º"
+  ],
+  "alts": {
+   "A": "Errada. Não há intervalo de uma hora a completar, pois a jornada é de apenas 6 horas efetivas. O intervalo devido já foi concedido.",
+   "B": "Certa. Das 7h às 13h15 são 6h15, mas descontando o intervalo de 15 minutos, a jornada de trabalho é de 6 horas. Pelo art. 71, § 1º, da CLT, nesse caso o intervalo é de 15 minutos, que Luana usufrui, então não tem direito a pagamento.",
+   "C": "Errada. O intervalo de uma hora vale para jornadas acima de 6 horas. Não há hora integral devida.",
+   "D": "Errada. Não há diferença de 45 minutos a ser paga, pois o intervalo mínimo aplicável já foi concedido integralmente."
+  }
+ },
+ "oab-45-75": {
+  "resumo": "Cautelar sem condenação transitada em julgado e fato fora do trabalho não afetam o contrato.",
+  "fundamento": [
+   "CLT, art. 482, d"
+  ],
+  "alts": {
+   "A": "Errada. Não há interrupção do contrato com pagamento de metade do salário. A tornozeleira, medida cautelar, não impede a prestação do serviço.",
+   "B": "Errada. A suspensão decorreria de prisão que impeça o trabalho. Tornozeleira não impede o comparecimento ao serviço.",
+   "C": "Errada. A justa causa por condenação criminal exige sentença transitada em julgado sem suspensão da pena (art. 482, d, da CLT). O processo está no início, e o fato ocorreu fora do trabalho.",
+   "D": "Certa. Sem condenação definitiva e com o fato ocorrido fora do ambiente de trabalho, não há motivo para extinguir, suspender ou interromper o contrato. A mera tornozeleira cautelar não gera consequência no vínculo."
+  }
+ },
+ "oab-45-76": {
+  "resumo": "A exceção de incompetência territorial deve ser apresentada em 5 dias da notificação, em peça autônoma, antes da audiência.",
+  "fundamento": [
+   "CLT, art. 800",
+   "CLT, art. 651"
+  ],
+  "alts": {
+   "A": "Errada. A competência territorial trabalhista, em regra, é do local da prestação do serviço (art. 651), Duque de Caxias. A escolha do empregado não a prorroga, e a exceção deve ser apresentada no prazo legal.",
+   "B": "Errada. Desde a Reforma Trabalhista, a exceção não é feita em preliminar de contestação nem oralmente em audiência, mas por petição no prazo de 5 dias.",
+   "C": "Certa. O art. 800 da CLT prevê que a exceção de incompetência territorial seja apresentada em petição fundamentada, em 5 dias a contar da notificação, antes da audiência.",
+   "D": "Errada. A exceção não é apresentada na audiência junto com a defesa, pois a CLT fixa o prazo de 5 dias a partir da notificação, antes da audiência."
+  }
+ },
+ "oab-45-77": {
+  "resumo": "Quem recebe salário até 40% do teto do RGPS tem gratuidade concedida, inclusive de ofício.",
+  "fundamento": [
+   "CLT, art. 790, §§ 3º e 4º"
+  ],
+  "alts": {
+   "A": "Errada. A CLT não é omissa: o art. 790, § 3º, traz critério objetivo, que é o salário até 40% do teto dos benefícios do RGPS.",
+   "B": "Certa. O art. 790, § 3º, da CLT permite ao juiz conceder, inclusive de ofício, a gratuidade a quem receba salário igual ou inferior a 40% do teto dos benefícios do RGPS. Lorena ganha um salário mínimo, abaixo desse limite.",
+   "C": "Errada. A concessão de ofício é expressamente permitida pela CLT, então não há julgamento extra petita.",
+   "D": "Errada. A gratuidade não é automática para qualquer trabalhador. Depende da faixa salarial ou da prova de insuficiência de recursos (art. 790, § 4º)."
+  }
+ },
+ "oab-45-78": {
+  "resumo": "A perícia de insalubridade pode ser feita por médico ou engenheiro do trabalho registrados no Ministério do Trabalho.",
+  "fundamento": [
+   "CLT, art. 195"
+  ],
+  "alts": {
+   "A": "Errada. A CLT não restringe a perícia a médico do trabalho, pois admite também o engenheiro do trabalho.",
+   "B": "Certa. O art. 195 da CLT determina que a caracterização da insalubridade se faça por perícia a cargo de médico do trabalho ou engenheiro do trabalho, registrados no Ministério do Trabalho. O protesto da empresa não procede.",
+   "C": "Errada. Não se admite qualquer profissional, pois a CLT exige médico ou engenheiro do trabalho registrado.",
+   "D": "Errada. A perícia não é exclusiva de engenheiro, pois também pode ser feita por médico do trabalho."
+  }
+ },
+ "oab-45-79": {
+  "resumo": "Contra decisão terminativa do TRT em dissídio coletivo cabe recurso ordinário, em 8 dias.",
+  "fundamento": [
+   "CLT, art. 895, II",
+   "Lei 5.584/1970, art. 6º"
+  ],
+  "alts": {
+   "A": "Certa. Das decisões definitivas ou terminativas dos TRTs em processos de competência originária, inclusive dissídios coletivos, cabe recurso ordinário no prazo de oito dias (CLT, art. 895, II).",
+   "B": "Errada. O recurso de revista não é cabível contra decisão em dissídio coletivo de competência originária do TRT, para a qual o recurso é o ordinário.",
+   "C": "Errada. Agravo de petição é recurso da execução. Aqui o processo foi extinto na fase de conhecimento.",
+   "D": "Errada. O recurso extraordinário é dirigido ao STF, em matéria constitucional, e não é o recurso cabível contra essa decisão do TRT."
+  }
+ },
+ "oab-45-80": {
+  "resumo": "Conflito de representação sindical entre sindicatos é de competência da Justiça do Trabalho.",
+  "fundamento": [
+   "Constituição Federal, art. 114, III"
+  ],
+  "alts": {
+   "A": "Certa. O art. 114, III, da CF atribui à Justiça do Trabalho processar ações sobre representação sindical entre sindicatos, o que inclui a disputa pela legitimidade de receber contribuições sindicais.",
+   "B": "Errada. A Justiça Federal comum não tem competência para ação entre sindicatos sobre representação sindical, que é matéria trabalhista.",
+   "C": "Errada. A Justiça Estadual comum também não tem essa competência, atribuída pela Constituição à Justiça do Trabalho.",
+   "D": "Errada. O Judiciário pode apreciar a disputa, e a Constituição ainda assegura acesso à Justiça (art. 5º, XXXV). O procedimento administrativo não é exclusivo."
+  }
+ }
+}

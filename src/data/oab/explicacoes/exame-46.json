@@ -1,0 +1,985 @@
+{
+ "oab-46-01": {
+  "resumo": "A advogada gestante tem direito de ingressar em fóruns e tribunais sem passar por detector de metais e a vaga reservada na garagem, em qualquer tribunal ou fórum.",
+  "fundamento": [
+   "Lei 8.906/1994 (Estatuto da Advocacia), art. 7º-A"
+  ],
+  "alts": {
+   "A": "Errada. O Estatuto garante a reserva de vagas em garagens dos fóruns e tribunais de modo geral, sem limitar a Justiça Federal.",
+   "B": "Errada. Os direitos da advogada gestante não se restringem aos Tribunais Superiores e valem também para fóruns estaduais de comarca.",
+   "C": "Certa. O art. 7º-A do Estatuto assegura à advogada gestante o ingresso sem detectores de metais e a reserva de vaga nas garagens de fóruns e tribunais.",
+   "D": "Errada. A reserva de vagas não é mera liberalidade do tribunal, pois decorre de previsão expressa do Estatuto da Advocacia."
+  }
+ },
+ "oab-46-02": {
+  "resumo": "O Procurador-Geral só pode advogar nas causas vinculadas à função, durante a investidura, não podendo manter as causas privadas.",
+  "fundamento": [
+   "Lei 8.906/1994, art. 29"
+  ],
+  "alts": {
+   "A": "Errada. A restrição não se limita às causas contra a Fazenda que o remunera, pois o exercício da advocacia fica restrito à função.",
+   "B": "Errada. O cargo de Procurador-Geral gera, sim, restrição ao exercício da advocacia privada durante a investidura.",
+   "C": "Errada. A restrição não separa causas tributárias de trabalhistas, pois alcança toda advocacia desvinculada da função.",
+   "D": "Certa. O Estatuto permite ao Procurador-Geral exercer a advocacia somente vinculada à função durante a investidura, então ele não pode continuar nas causas privadas."
+  }
+ },
+ "oab-46-03": {
+  "resumo": "Alfredo pode estagiar e se inscrever como estagiário mesmo após formado, em escritório credenciado pela OAB.",
+  "fundamento": [
+   "Lei 8.906/1994, art. 9º"
+  ],
+  "alts": {
+   "A": "Errada. O Estatuto não limita o estágio a quem ainda cursa os últimos anos, pois admite o bacharel que ainda não foi aprovado no Exame.",
+   "B": "Errada. O estágio profissional pode ser feito em escritório credenciado pela OAB, não apenas na instituição de ensino.",
+   "C": "Certa. O art. 9º admite o estágio profissional de advocacia, inclusive para o bacharel após a conclusão do curso, em escritório credenciado pela OAB, com inscrição como estagiário.",
+   "D": "Errada. A inscrição no quadro de estagiários não se restringe a quem ainda cursa Direito, pois o Estatuto também a permite ao bacharel."
+  }
+ },
+ "oab-46-04": {
+  "resumo": "Sócios da mesma sociedade de advogados não podem representar em juízo clientes com interesses opostos.",
+  "fundamento": [
+   "Lei 8.906/1994, art. 15, § 6º"
+  ],
+  "alts": {
+   "A": "Certa. O Estatuto veda que advogados sócios da mesma sociedade, ou a ela associados, representem em juízo clientes com interesses opostos.",
+   "B": "Errada. Um compromisso escrito não afasta a vedação, que é legal e não pode ser afastada por acordo.",
+   "C": "Errada. Informar o juiz não resolve o impedimento, pois a proibição se mantém independentemente de comunicação.",
+   "D": "Errada. Atuar de forma independente ou com corpo auxiliar próprio não afasta a vedação para sócios da mesma sociedade."
+  }
+ },
+ "oab-46-05": {
+  "resumo": "Na aplicação da sanção, o exercício assíduo e proficiente de mandato em órgão da OAB deve ser considerado como atenuante.",
+  "fundamento": [
+   "Lei 8.906/1994, arts. 34, IV, 35, 36, 39 e 40"
+  ],
+  "alts": {
+   "A": "Errada. A multa não substitui isoladamente a censura, pois o Estatuto a prevê cumulada com a sanção principal, em caso de circunstâncias agravantes.",
+   "B": "Errada. As sanções constam dos assentamentos do inscrito após o trânsito em julgado, mas a censura não pode ser objeto de publicidade.",
+   "C": "Errada. A censura pode ser convertida em advertência, sem registro nos assentamentos, havendo circunstâncias atenuantes, e a gravidade da conduta não é obstáculo.",
+   "D": "Certa. O art. 40 do Estatuto manda considerar, na aplicação das sanções, o exercício assíduo e proficiente de mandato em qualquer órgão da OAB, entre outras circunstâncias."
+  }
+ },
+ "oab-46-06": {
+  "resumo": "Havendo bloqueio de bens, o advogado pode pedir ao juiz o desbloqueio de até 20% para pagar honorários e custos da defesa.",
+  "fundamento": [
+   "Lei 8.906/1994 (alterada pela Lei 14.365/2022)",
+   "Código de Ética e Disciplina da OAB"
+  ],
+  "alts": {
+   "A": "Certa. O Estatuto, na redação dada pela Lei 14.365/2022, permite ao advogado pedir o desbloqueio de até 20% dos bens para pagar honorários e custos da defesa.",
+   "B": "Errada. A participação em bens particulares do cliente não é admitida como saída automática e pressupõe ajuste prévio, o que não houve.",
+   "C": "Errada. A cláusula de êxito é admitida, mas a invalidade da forma não leva ao pagamento só de sucumbência, e a questão se resolve pela hipótese do bloqueio.",
+   "D": "Errada. A cláusula de honorários de êxito (quota litis) não é vedada, então não há que se falar em arbitramento obrigatório pelo CPC."
+  }
+ },
+ "oab-46-07": {
+  "resumo": "A divulgação da advocacia em conjunto com outra atividade é vedada, ainda que haja afinidade entre elas.",
+  "fundamento": [
+   "Provimento 205/2021 do Conselho Federal da OAB"
+  ],
+  "alts": {
+   "A": "Errada. Não se permite a divulgação conjunta, e a avaliação do TED não torna lícita a publicidade que mistura a advocacia com outra atividade.",
+   "B": "Errada. Mesmo que a outra atividade seja regulamentada, a OAB não pode autorizar publicidade cruzada com a advocacia.",
+   "C": "Certa. A divulgação da advocacia junto a outra atividade é vedada, ainda que exercida pela mesma pessoa e com afinidade temática.",
+   "D": "Errada. A afinidade temática e a identidade da pessoa não excepcionam a vedação, por isso a divulgação conjunta continua proibida."
+  }
+ },
+ "oab-46-08": {
+  "resumo": "O advogado não pode fazer colaboração premiada contra cliente ou ex-cliente, sob pena de sanção disciplinar de exclusão e responsabilização penal.",
+  "fundamento": [
+   "Lei 8.906/1994 (alterada pela Lei 14.365/2022)"
+  ],
+  "alts": {
+   "A": "Errada. A vedação independe do benefício penal obtido, pois o problema é a violação do sigilo e da confiança do cliente.",
+   "B": "Errada. A vedação alcança também quem foi cliente, sendo irrelevante o fim do vínculo formal.",
+   "C": "Errada. A autorização judicial do acordo não afasta a infração ética, que continua sujeita a processo disciplinar.",
+   "D": "Certa. O advogado não pode colaborar contra quem é ou foi seu cliente, e a violação pode levar à exclusão dos quadros da OAB, sem prejuízo da responsabilização penal."
+  }
+ },
+ "oab-46-09": {
+  "resumo": "A postura de Sócrates é zetética, pois questiona o ser do conceito de ladrão, em vez de buscar uma decisão.",
+  "fundamento": [
+   "Tercio Sampaio Ferraz Junior, Introdução ao Estudo do Direito"
+  ],
+  "alts": {
+   "A": "Errada. Colocar em dúvida o conceito é enfoque zetético, não dogmático, pois o dogmático busca decidir e orientar a ação.",
+   "B": "Certa. Perguntar o que é um ladrão acentua a dúvida e o aspecto ontológico (o ser), que são traços das questões zetéticas.",
+   "C": "Errada. Usar os conceitos de roubo e furto do Código Penal para decidir é enfoque dogmático, pois parte de normas postas para solucionar o caso.",
+   "D": "Errada. O texto não diz que o enfoque zetético deva ceder à dogmática, pois ele é uma perspectiva complementar e não contraproducente."
+  }
+ },
+ "oab-46-10": {
+  "resumo": "Aplicar a lei de greve do setor privado aos servidores é uso da analogia.",
+  "fundamento": [
+   "Decreto-Lei 4.657/1942 (LINDB), art. 4º"
+  ],
+  "alts": {
+   "A": "Errada. Costume é prática social reiterada, e o STF não se baseou nisso, mas em semelhança com norma existente.",
+   "B": "Errada. Equidade é a busca da justiça no caso concreto sem regra aplicável, e não a extensão de norma de caso semelhante.",
+   "C": "Certa. Havendo lacuna e semelhança, aplicou-se ao caso omisso a norma de caso semelhante, o que é analogia, prevista no art. 4º da LINDB.",
+   "D": "Errada. Princípios gerais de direito são normas amplas e abstratas, mas o STF aplicou uma lei específica por semelhança."
+  }
+ },
+ "oab-46-11": {
+  "resumo": "Maria pode impetrar habeas data para retificar seus dados, mas precisa de advogado com capacidade postulatória.",
+  "fundamento": [
+   "CF/1988, art. 5º, LXXII",
+   "Lei 9.507/1997"
+  ],
+  "alts": {
+   "A": "Errada. A retificação de dados pessoais em registro público é objeto próprio do habeas data, não do mandado de segurança.",
+   "B": "Errada. O habeas data é o remédio adequado para a retificação, e não é necessário processo sigiloso.",
+   "C": "Certa. O habeas data serve ao conhecimento e à retificação de dados pessoais, e sua impetração exige advogado com capacidade postulatória.",
+   "D": "Errada. O habeas data não serve só para acesso, pois a Constituição também o prevê para retificar dados."
+  }
+ },
+ "oab-46-12": {
+  "resumo": "Estado, Município e União, nos termos da lei, participam do resultado econômico da exploração de petróleo e gás natural.",
+  "fundamento": [
+   "CF/1988, art. 20, § 1º"
+  ],
+  "alts": {
+   "A": "Errada. A participação não é exclusiva do Município, pois a Constituição também contempla outros entes.",
+   "B": "Certa. O art. 20, § 1º, assegura aos Estados, ao DF, aos Municípios e a órgãos da administração direta da União participação no resultado da exploração ou compensação financeira.",
+   "C": "Errada. Embora a União seja titular dos recursos minerais, a Constituição assegura participação ou compensação a Estados e Municípios.",
+   "D": "Errada. A União também é contemplada, então a participação não se restringe ao Estado e ao Município."
+  }
+ },
+ "oab-46-13": {
+  "resumo": "A decisão em ADI não vincula o legislador na função típica de legislar, então cabe nova ADI contra a lei de conteúdo idêntico.",
+  "fundamento": [
+   "CF/1988, art. 102, § 2º",
+   "Lei 9.868/1999"
+  ],
+  "alts": {
+   "A": "Errada. O efeito vinculante não alcança a função legislativa típica, então não cabe reclamação contra a nova lei, e o caminho é nova ADI.",
+   "B": "Certa. Segundo o STF, o efeito vinculante não atinge o legislador ao legislar, logo é possível nova ADI contra a Lei X/2025.",
+   "C": "Errada. Não há impedimento a que qualquer legitimado ajuíze nova ADI contra a lei reeditada.",
+   "D": "Errada. Nova ADI é cabível, mas não porque o Legislativo esteja vinculado, pois ele não está quanto à função de legislar."
+  }
+ },
+ "oab-46-14": {
+  "resumo": "O Governador pode decretar a intervenção no Município por falta de prestação de contas, sem autorização legislativa ou judicial prévia.",
+  "fundamento": [
+   "CF/1988, art. 35, II"
+  ],
+  "alts": {
+   "A": "Errada. Não cabe ao Município requerer ao STF a intervenção estadual em município, que é decretada pelo Governador.",
+   "B": "Errada. A hipótese de contas não prestadas, prevista no art. 35, II, não exige decisão judicial prévia.",
+   "C": "Errada. Não se exige autorização prévia da Assembleia Legislativa para decretar a intervenção nessa hipótese.",
+   "D": "Certa. A falta de prestação de contas devidas é hipótese expressa de intervenção estadual no Município (art. 35, II), decretada pelo Governador sem autorização prévia."
+  }
+ },
+ "oab-46-15": {
+  "resumo": "A decisão do Tribunal de Contas que imputa débito tem eficácia de título executivo extrajudicial e é cobrada por execução fiscal.",
+  "fundamento": [
+   "CF/1988, art. 71, § 3º"
+  ],
+  "alts": {
+   "A": "Errada. Os Tribunais de Contas não são subordinados ao Legislativo, e a decisão não depende de confirmação da Assembleia.",
+   "B": "Errada. A decisão que imputa débito já é título executivo, sendo dispensável ação declaratória prévia.",
+   "C": "Certa. O art. 71, § 3º, atribui eficácia de título executivo às decisões do Tribunal de Contas de que resulte imputação de débito ou multa.",
+   "D": "Errada. O Tribunal de Contas pode imputar débito, e a decisão não depende de ordem judicial."
+  }
+ },
+ "oab-46-16": {
+  "resumo": "A lei de subsídios do Prefeito deve ter iniciativa da Câmara Municipal, e não do Chefe do Executivo.",
+  "fundamento": [
+   "CF/1988, art. 29, V"
+  ],
+  "alts": {
+   "A": "Errada. A forma de lei existe, mas a iniciativa é da Câmara, então a lei aprovada é inconstitucional.",
+   "B": "Errada. Seguir a Lei Orgânica não basta, pois a regra de iniciativa vem da Constituição.",
+   "C": "Errada. Mesmo que o prefeito não seja beneficiado, a iniciativa do projeto deve ser da Câmara Municipal.",
+   "D": "Certa. O art. 29, V exige lei de iniciativa da Câmara para fixar os subsídios do Prefeito, então a lei de iniciativa do prefeito é incompatível com a Constituição."
+  }
+ },
+ "oab-46-17": {
+  "resumo": "Segundo o STF, o conflito possessório anterior a 1988 não impede o reconhecimento da ocupação tradicional, pois não vale o marco temporal.",
+  "fundamento": [
+   "CF/1988, arts. 231 e 232",
+   "STF, RE 1.017.365 (Tema 1031)"
+  ],
+  "alts": {
+   "A": "Errada. A comunidade indígena tem legitimidade própria, e a Constituição prevê que comunidades e organizações indígenas podem ir a juízo (art. 232).",
+   "B": "Certa. O STF rejeitou o marco temporal, então a continuidade do conflito possessório desde antes de 1988 não impede reconhecer a ocupação tradicional.",
+   "C": "Errada. As terras indígenas são inalienáveis e indisponíveis (art. 231, § 4º), logo não pode haver acordo de venda.",
+   "D": "Errada. Os índios, suas comunidades e organizações podem ingressar em juízo (art. 232), então a representação pela Funai não é obrigatória."
+  }
+ },
+ "oab-46-18": {
+  "resumo": "Para o STF, tratados de direitos humanos anteriores à EC 45/2004 e não aprovados pelo rito do art. 5º, § 3º, têm status supralegal.",
+  "fundamento": [
+   "CF/1988, art. 5º, §§ 2º e 3º",
+   "STF, RE 466.343"
+  ],
+  "alts": {
+   "A": "Errada. O STF abandonou a tese de status de lei ordinária, passando a reconhecer o caráter supralegal.",
+   "B": "Errada. O STF não reconhece status supraconstitucional, porque a Constituição prevalece sobre os tratados.",
+   "C": "Errada. Só têm status constitucional os tratados aprovados pelo rito do art. 5º, § 3º, e os anteriores ficam acima da lei e abaixo da Constituição.",
+   "D": "Certa. A posição do STF é de que tais tratados têm status supralegal, acima das leis e abaixo da Constituição."
+  }
+ },
+ "oab-46-19": {
+  "resumo": "Maria só pode concorrer no Estado em que tenha domicílio eleitoral, fixado ao menos seis meses antes da eleição.",
+  "fundamento": [
+   "CF/1988, art. 14, § 3º, IV",
+   "Lei 9.504/1997, art. 9º"
+  ],
+  "alts": {
+   "A": "Certa. É condição de elegibilidade o domicílio eleitoral na circunscrição, e a lei exige que ele seja fixado ao menos seis meses antes do pleito.",
+   "B": "Errada. O domicílio não pode ser definido no momento do registro, pois o prazo mínimo se conta antes da eleição.",
+   "C": "Errada. O caráter nacional do cargo não dispensa o domicílio eleitoral no Estado em que ela se candidata.",
+   "D": "Errada. O domicílio eleitoral é mais flexível que o civil, pois pode ser demonstrado por vínculos como o profissional ou o patrimonial, e não só pelo local em que passa mais tempo."
+  }
+ },
+ "oab-46-20": {
+  "resumo": "Há captação ilícita de recursos, e a medida segue o rito da AIJE.",
+  "fundamento": [
+   "Lei 9.504/1997, arts. 24 e 30-A",
+   "Lei Complementar 64/1990, art. 22"
+  ],
+  "alts": {
+   "A": "Certa. A doação estimável em dinheiro feita por entidade vedada configura captação ilícita de recursos, apurada pelo rito do art. 22 da LC 64/1990.",
+   "B": "Errada. A doação pode ser estimável em dinheiro, então a ausência de repasse financeiro não afasta o ilícito.",
+   "C": "Errada. A diplomação foi recente, então ainda cabe a medida no prazo legal, e não houve preclusão.",
+   "D": "Errada. A lei admite doações estimáveis em dinheiro, e a vedação aqui decorre da origem da doação."
+  }
+ },
+ "oab-46-21": {
+  "resumo": "A parte relativa aos bens no Brasil não pode ser homologada, pois é de competência exclusiva da jurisdição brasileira.",
+  "fundamento": [
+   "Código de Processo Civil, art. 23, II"
+  ],
+  "alts": {
+   "A": "Errada. A razão não é a necessidade de conversão em decisão judicial, e sim a competência exclusiva brasileira quanto aos bens aqui situados.",
+   "B": "Errada. O consentimento dos herdeiros não supera a competência exclusiva da autoridade judiciária brasileira.",
+   "C": "Errada. Não há homologação parcial com efeitos automáticos, pois nessa parte a competência é exclusiva do Brasil.",
+   "D": "Certa. Compete exclusivamente à autoridade judiciária brasileira confirmar testamento particular e fazer inventário e partilha de bens situados no Brasil (CPC, art. 23, II)."
+  }
+ },
+ "oab-46-22": {
+  "resumo": "O regime de bens segue a lei do país do domicílio comum dos nubentes, aqui a alemã.",
+  "fundamento": [
+   "LINDB (Decreto-Lei 4.657/1942), art. 7º, § 4º"
+  ],
+  "alts": {
+   "A": "Errada. A lei francesa não se aplica, pois a nacionalidade de François não define o regime de bens.",
+   "B": "Errada. A lei brasileira não incide, pois a nacionalidade de Maria não é critério para o regime de bens.",
+   "C": "Certa. Pelo art. 7º, § 4º, o regime de bens segue a lei do país do domicílio dos nubentes, e eles eram domiciliados na Alemanha ao casar.",
+   "D": "Errada. A lei holandesa não se aplica, porque o domicílio atual de François não é o critério da LINDB."
+  }
+ },
+ "oab-46-23": {
+  "resumo": "É proibido ao BNDES emprestar a Município para pagar despesas com pessoal.",
+  "fundamento": [
+   "CF/1988, art. 167, X",
+   "Lei Complementar 101/2000 (LRF)"
+  ],
+  "alts": {
+   "A": "Certa. A Constituição veda empréstimo de instituições financeiras federais a Municípios para pagar despesas com pessoal.",
+   "B": "Errada. A oferta de garantia não afasta a vedação constitucional.",
+   "C": "Errada. O BNDES não tem faculdade nesse caso, pois a vedação é constitucional.",
+   "D": "Errada. Estado não pode emprestar ao Município para esse fim com base na LRF, e a vedação do art. 167, X vale para instituições federais."
+  }
+ },
+ "oab-46-24": {
+  "resumo": "A LOA da União pode trazer previsão de investimentos plurianuais e em andamento, como adequado às regras constitucionais.",
+  "fundamento": [
+   "CF/1988, art. 165"
+  ],
+  "alts": {
+   "A": "Errada. A inclusão na LOA não é indevida, pois o orçamento pode prever as despesas de investimentos em andamento e plurianuais.",
+   "B": "Errada. A LDO trata de metas, prioridades e orientação do orçamento, e não é o único lugar de investimentos plurianuais.",
+   "C": "Certa. O texto constitucional admite essas previsões na LOA, e a inclusão dos investimentos está em conformidade com as regras orçamentárias.",
+   "D": "Errada. Não há restrição a que somente os investimentos em andamento constem da LOA."
+  }
+ },
+ "oab-46-25": {
+  "resumo": "A lei é inconstitucional por violar a reserva de lei complementar e a anterioridade nonagesimal, mas não a anual.",
+  "fundamento": [
+   "CF/1988, arts. 154, I, 195, § 4º e § 6º"
+  ],
+  "alts": {
+   "A": "Errada. A contribuição de seguridade é exceção à anterioridade anual (art. 195, § 6º), então a lei não viola o princípio anual.",
+   "B": "Certa. A nova contribuição exige lei complementar (art. 195, § 4º c/c art. 154, I), é exceção à anterioridade anual e deve respeitar noventa dias, e entre 1º/9 e 1º/11 passaram só cerca de 61.",
+   "C": "Errada. A nova contribuição de seguridade exige lei complementar e deve respeitar a anterioridade nonagesimal.",
+   "D": "Errada. A exceção alcança só a anterioridade anual, de modo que a nonagesimal continua exigida e foi violada."
+  }
+ },
+ "oab-46-26": {
+  "resumo": "A prescrição intercorrente da LEF ainda não se consumou, pois após 1 ano de suspensão corre o prazo quinquenal.",
+  "fundamento": [
+   "Lei 6.830/1980 (LEF), art. 40",
+   "Súmula 314 do STJ"
+  ],
+  "alts": {
+   "A": "Errada. A prescrição direta não ocorreu, pois a execução foi ajuizada e a citação por edital ocorreu a tempo.",
+   "B": "Errada. A citação por edital foi realizada, então a prescrição não ficou impedida, e o problema é o prazo intercorrente.",
+   "C": "Errada. A prescrição intercorrente está na LEF, art. 40, e não no Código Tributário Nacional.",
+   "D": "Certa. Com a ciência da Fazenda da falta de bens, suspende-se a execução por um ano e só depois corre o prazo quinquenal, de modo que em julho de 2025 ainda não havia prescrição."
+  }
+ },
+ "oab-46-27": {
+  "resumo": "A ação anulatória da decisão administrativa que denega restituição prescreve em dois anos.",
+  "fundamento": [
+   "CTN, art. 169",
+   "Súmula 498 do STJ",
+   "Súmula Vinculante 21 do STF"
+  ],
+  "alts": {
+   "A": "Errada. A retenção foi indevida, pois não incide imposto de renda sobre indenização por danos morais (Súmula 498 do STJ).",
+   "B": "Certa. A ação anulatória da decisão administrativa que denegar a restituição prescreve em dois anos, conforme o art. 169 do CTN.",
+   "C": "Errada. Não é necessário esgotar a via administrativa para buscar o Judiciário.",
+   "D": "Errada. É inconstitucional exigir depósito prévio para recorrer administrativamente (Súmula Vinculante 21)."
+  }
+ },
+ "oab-46-28": {
+  "resumo": "A Cide-combustíveis pode ter a alíquota reduzida e restabelecida por decreto.",
+  "fundamento": [
+   "CF/1988, art. 177, § 4º, I, b"
+  ],
+  "alts": {
+   "A": "Errada. O restabelecimento da alíquota não se submete à anterioridade anual, que é afastada pela Constituição, e passaram mais de noventa dias.",
+   "B": "Errada. A redução por decreto é permitida pela Constituição.",
+   "C": "Certa. O art. 177, § 4º, I, b permite ao Executivo reduzir e restabelecer as alíquotas da Cide-combustíveis.",
+   "D": "Errada. A legalidade tributária é excepcionada pela Constituição para essa Cide, então o decreto é válido."
+  }
+ },
+ "oab-46-29": {
+  "resumo": "O decreto pode fixar a data de pagamento da taxa mesmo sem previsão na lei, por ser legislação tributária.",
+  "fundamento": [
+   "CTN, arts. 96 e 160",
+   "CF/1988, art. 145, II"
+  ],
+  "alts": {
+   "A": "Errada. O prazo de pagamento pode ser fixado por norma infralegal, sem exigir lei.",
+   "B": "Errada. Os 30 dias do art. 160 do CTN só valem quando a legislação não fixa prazo, então o decreto pode fixar outro.",
+   "C": "Errada. A taxa de polícia por fiscalização pode ser instituída pelo Município, nos termos do art. 145, II.",
+   "D": "Certa. O prazo de pagamento não exige lei, e o decreto integra a legislação tributária (CTN, art. 96), então pode fixar a data."
+  }
+ },
+ "oab-46-30": {
+  "resumo": "A intenção de recorrer do julgamento das propostas deve ser imediata, e as razões contam da intimação ou ata de habilitação.",
+  "fundamento": [
+   "Lei 14.133/2021, art. 165, § 1º"
+  ],
+  "alts": {
+   "A": "Errada. Cabe recurso contra o julgamento das propostas, não havendo vedação expressa.",
+   "B": "Errada. A intenção de recorrer deve ser manifestada imediatamente, sob pena de preclusão, e não apenas depois da habilitação.",
+   "C": "Errada. O ponto é o recurso, com intenção imediata e razões no prazo da ata, e não o pedido de reconsideração nos termos descritos.",
+   "D": "Certa. A intenção de recorrer é imediata, e o prazo das razões conta da intimação ou da ata de habilitação ou inabilitação, com apreciação em fase única."
+  }
+ },
+ "oab-46-31": {
+  "resumo": "A ação de desapropriação deve ser proposta no foro da situação do bem, quando o autor é o Estado.",
+  "fundamento": [
+   "Decreto-Lei 3.365/1941, arts. 7º, 11, 15 e 20"
+  ],
+  "alts": {
+   "A": "Certa. Sendo outro o autor que não a União, a ação é proposta no foro da situação dos bens, ou seja, a comarca de Sigma.",
+   "B": "Errada. Declarada a utilidade pública, as autoridades podem ingressar nos prédios sem autorização judicial, com força policial se houver oposição (art. 7º).",
+   "C": "Errada. Na imissão provisória o depósito é do valor arbitrado pelo juiz, e não do valor que o expropriado entender justo.",
+   "D": "Errada. A contestação só pode tratar de vício do processo ou do preço (art. 20), e não da inexistência de utilidade pública."
+  }
+ },
+ "oab-46-32": {
+  "resumo": "Não há irregularidade, pois a reunião tratou de documentos sigilosos e matéria administrativa.",
+  "fundamento": [
+   "Lei 13.848/2019"
+  ],
+  "alts": {
+   "A": "Errada. A falta de gravação não gera anulação, pois a regra não se aplica a reunião sigilosa ou administrativa.",
+   "B": "Certa. Reuniões sobre documentos sigilosos e matérias administrativas não precisam seguir a publicidade e a gravação exigidas para as deliberações do Conselho Diretor.",
+   "C": "Errada. Não era necessária a prévia divulgação nesse caso, pois a reunião era sigilosa e administrativa.",
+   "D": "Errada. Não há irregularidade a anular, por isso a alternativa é inexata."
+  }
+ },
+ "oab-46-33": {
+  "resumo": "Cabe agravo de instrumento contra a decisão que rejeita preliminares na contestação em ação de improbidade.",
+  "fundamento": [
+   "Lei 8.429/1992, art. 17, § 9º-A"
+  ],
+  "alts": {
+   "A": "Errada. Apelação é recurso contra sentença, e a decisão que rejeita preliminares é interlocutória.",
+   "B": "Certa. O art. 17, § 9º-A da Lei de Improbidade prevê agravo de instrumento dessa decisão.",
+   "C": "Errada. Há recurso cabível, então a defesa não depende apenas de pedido de reconsideração.",
+   "D": "Errada. Mesmo sem enfrentar o mérito, a decisão é impugnável por agravo de instrumento."
+  }
+ },
+ "oab-46-34": {
+  "resumo": "A competência para decidir recursos administrativos não pode ser delegada.",
+  "fundamento": [
+   "Lei 9.784/1999, arts. 12, 13 e 14"
+  ],
+  "alts": {
+   "A": "Certa. O art. 13 proíbe a delegação para decisão de recursos administrativos, além de atos normativos e matérias de competência exclusiva.",
+   "B": "Errada. A delegação é revogável a qualquer tempo, e o desfazimento não se confunde com avocação.",
+   "C": "Errada. A delegação pode ocorrer a órgão não subordinado hierarquicamente, quando houver conveniência.",
+   "D": "Errada. As decisões por delegação mencionam essa qualidade, mas são consideradas editadas pelo delegado."
+  }
+ },
+ "oab-46-35": {
+  "resumo": "O princípio do usuário-pagador justifica a cobrança pelo uso da água.",
+  "fundamento": [
+   "Lei 9.433/1997",
+   "Lei 6.938/1981, art. 4º, VII"
+  ],
+  "alts": {
+   "A": "Errada. A cobrança pelo uso não depende de dano ambiental, e a prevenção não é o fundamento.",
+   "B": "Errada. A cobrança não é por danos futuros nem se funda no desenvolvimento sustentável.",
+   "C": "Certa. Pelo usuário-pagador, quem usa o recurso natural em benefício privado paga à coletividade, o que é a cobrança pelo uso da água.",
+   "D": "Errada. A cobrança não depende de prova pericial de dano, e a precaução não é o fundamento."
+  }
+ },
+ "oab-46-36": {
+  "resumo": "Na APA, a propriedade privada é mantida, e as condições de pesquisa e visitação são fixadas pelo proprietário, nos limites legais.",
+  "fundamento": [
+   "Lei 9.985/2000, arts. 15 e 22"
+  ],
+  "alts": {
+   "A": "Certa. O art. 15 diz que, nas áreas particulares da APA, o proprietário estabelece as condições de pesquisa e visitação, observadas as exigências legais.",
+   "B": "Errada. A unidade de conservação é criada por ato do Poder Público, então o decreto pode ser usado.",
+   "C": "Errada. A APA é de uso sustentável e admite propriedade privada, então não exige desapropriação.",
+   "D": "Errada. A APA é unidade de uso sustentável, não de proteção integral."
+  }
+ },
+ "oab-46-37": {
+  "resumo": "Clarice é capaz, pois o casamento cessa a incapacidade, e Maria é relativamente incapaz.",
+  "fundamento": [
+   "Código Civil, arts. 4º, I e 5º, parágrafo único, II"
+  ],
+  "alts": {
+   "A": "Certa. O casamento é causa de cessação da incapacidade, então Clarice, casada, é capaz.",
+   "B": "Errada. A matrícula no ensino superior não emancipa Maria, que segue relativamente incapaz.",
+   "C": "Errada. Clarice, por estar casada, é capaz, então nem todas são incapazes.",
+   "D": "Errada. Menores entre 16 e 18 anos são relativamente incapazes, e Clarice é capaz pelo casamento."
+  }
+ },
+ "oab-46-38": {
+  "resumo": "O regime é a separação obrigatória de bens, pois falta inventário e partilha dos bens do cônjuge falecido.",
+  "fundamento": [
+   "Código Civil, arts. 1.523, I e 1.641, I"
+  ],
+  "alts": {
+   "A": "Errada. A separação não é convencional, mas obrigatória.",
+   "B": "Errada. A autonomia é limitada pela lei, que impõe separação obrigatória nessa situação.",
+   "C": "Errada. A comunhão parcial não é possível, pois há causa que impõe separação obrigatória.",
+   "D": "Certa. O viúvo com filho do cônjuge falecido que não fez inventário e partilha deve casar pela separação obrigatória, para evitar confusão patrimonial."
+  }
+ },
+ "oab-46-39": {
+  "resumo": "O Ministério Público tem legitimidade para pedir a exclusão por indignidade nos casos de homicídio doloso contra o autor da herança.",
+  "fundamento": [
+   "Código Civil, arts. 1.814 e 1.815, § 2º"
+  ],
+  "alts": {
+   "A": "Errada. Não só Mateus tem legitimidade, pois o MP também a tem no caso de homicídio.",
+   "B": "Certa. O MP pode demandar a exclusão do herdeiro que matou o autor da herança, por previsão do art. 1.815, § 2º.",
+   "C": "Errada. A recusa do tutor não impede o pedido, porque o MP também é legitimado.",
+   "D": "Errada. A exclusão não depende da concordância do tutor."
+  }
+ },
+ "oab-46-40": {
+  "resumo": "O contrato é nulo por inobservância da forma, mas pode ser convertido em promessa de compra e venda.",
+  "fundamento": [
+   "Código Civil, arts. 108, 166, IV e 170"
+  ],
+  "alts": {
+   "A": "Errada. Para imóvel desse valor é necessária escritura pública, e o instrumento particular não basta.",
+   "B": "Certa. Faltou a escritura pública (art. 108), o que gera nulidade (art. 166, IV), mas o negócio pode ser convertido em outro cujos requisitos preenche (art. 170), como a promessa de compra e venda.",
+   "C": "Errada. A inobservância da forma gera nulidade, e não anulabilidade, e não há prazo decadencial de dois anos nesse caso.",
+   "D": "Errada. Sendo nulo, o negócio não é convalidável por reconhecimento de firmas."
+  }
+ },
+ "oab-46-41": {
+  "resumo": "A preempção tem efeito obrigacional: o preterido não toma o imóvel de terceiro, mas pede perdas e danos.",
+  "fundamento": [
+   "Código Civil, art. 518"
+  ],
+  "alts": {
+   "A": "Certa. A preferência convencional (preempção) gera obrigação pessoal. Quem a descumpre responde por perdas e danos, e o preterido não retoma o bem do terceiro.",
+   "B": "Errada. A notificação posterior ao terceiro não faz Eduardo reaver o imóvel, pois o direito não é real e não persegue o bem.",
+   "C": "Errada. Eduardo não perdeu o direito de ser indenizado: o descumprimento por Clara gera perdas e danos independentemente da ciência de Flávio.",
+   "D": "Errada. O prazo de 180 dias é o do exercício da preferência (art. 516), mas o preterido não pode haver o bem do terceiro; a consequência é a indenização."
+  }
+ },
+ "oab-46-42": {
+  "resumo": "A interdição do mandante (Sara) extingue o mandato, então Vítor não tem mais poderes.",
+  "fundamento": [
+   "Código Civil, art. 682"
+  ],
+  "alts": {
+   "A": "Errada. Pode haver conflito de interesses, mas a razão determinante para não recomendar a compra é a extinção do mandato.",
+   "B": "Certa. A interdição do mandante é causa de extinção do mandato, de modo que a procuração perdeu eficácia e Vítor não representa mais Sara.",
+   "C": "Errada. A incapacidade superveniente do mandante extingue o mandato, mesmo que haja prazo determinado.",
+   "D": "Errada. A forma pública e a higidez no momento da outorga não impedem a extinção do mandato pela interdição posterior."
+  }
+ },
+ "oab-46-43": {
+  "resumo": "Internação só cabe nas hipóteses legais, e o furto sem violência ou reiteração não se enquadra.",
+  "fundamento": [
+   "ECA, art. 122"
+  ],
+  "alts": {
+   "A": "Errada. A primariedade não impede a advertência; esta pode ser aplicada a ato infracional sem violência, e a medida é possível.",
+   "B": "Errada. A internação é medida excepcional e só cabe nos casos do art. 122, o que não ocorre num furto sem violência e sem reiteração.",
+   "C": "Errada. A semiliberdade também é medida restritiva de liberdade e é desproporcional diante de ato leve e adolescente primário.",
+   "D": "Certa. O ECA só admite internação em ato com grave ameaça ou violência, reiteração no cometimento de outras infrações graves ou descumprimento reiterado de medida anterior. Nada disso ocorreu."
+  }
+ },
+ "oab-46-44": {
+  "resumo": "O adolescente não pode trabalhar à noite, entre 22h e 5h, e a atividade oferecida é de meia-noite às 4h.",
+  "fundamento": [
+   "ECA, art. 67, I",
+   "Constituição Federal, art. 7º, XXXIII"
+  ],
+  "alts": {
+   "A": "Errada. O trabalho do adolescente sofre restrições, entre elas a proibição do trabalho noturno.",
+   "B": "Errada. O adolescente a partir de 16 anos pode trabalhar; aos 14 só como aprendiz. A idade de 17 anos não impede o emprego formal.",
+   "C": "Certa. O ECA veda ao adolescente o trabalho noturno, assim considerado o realizado entre 22h e 5h. O horário de meia-noite às 4h está nessa faixa.",
+   "D": "Errada. A frequência escolar importa, mas não autoriza o trabalho noturno, que é proibido ao menor de 18 anos."
+  }
+ },
+ "oab-46-45": {
+  "resumo": "A ausência injustificada do credor à audiência interrompe os encargos da mora do seu crédito.",
+  "fundamento": [
+   "Código de Defesa do Consumidor, art. 104-A, § 2º"
+  ],
+  "alts": {
+   "A": "Errada. A lei não prevê vencimento antecipado da dívida do consumidor como efeito da ausência do credor.",
+   "B": "Certa. O não comparecimento injustificado do credor suspende a exigibilidade do débito e interrompe os encargos da mora, além de sujeitá-lo ao plano compulsório.",
+   "C": "Errada. A ausência não libera o credor para cobrar individualmente, pois a exigibilidade do débito fica suspensa.",
+   "D": "Errada. A submissão ao plano compulsório ocorre em condições próprias, com pagamento após os credores que aderiram, e não nas mesmas condições deles."
+  }
+ },
+ "oab-46-46": {
+  "resumo": "Sem previsão contratual expressa, clara e destacada, o banco não pode debitar o mínimo da fatura da conta-corrente.",
+  "fundamento": [
+   "Código de Defesa do Consumidor, art. 54-B"
+  ],
+  "alts": {
+   "A": "Errada. Sem previsão contratual, o banco não pode debitar a fatura da conta do consumidor, e prazos de inadimplência não suprem isso.",
+   "B": "Errada. Cartão de crédito e conta-corrente são contratos distintos, e o débito automático depende de autorização contratual.",
+   "C": "Errada. Mesmo havendo saldo, a falta de previsão contratual impede o débito automático do valor integral.",
+   "D": "Certa. Por serem contratos distintos, o débito do valor mínimo exige previsão expressa, clara e destacada no contrato."
+  }
+ },
+ "oab-46-47": {
+  "resumo": "O protesto cambial interrompe a prescrição da nota promissória, e o prazo de 3 anos ainda não se esgotou.",
+  "fundamento": [
+   "Lei Uniforme de Genebra (Decreto 57.663/1966), art. 70",
+   "Código Civil, art. 202, III"
+  ],
+  "alts": {
+   "A": "Certa. A prescrição da execução contra o emitente é de 3 anos do vencimento (até dez/2024). O protesto lavrado em dez/2023 a interrompeu, e a execução ainda é possível.",
+   "B": "Errada. O prazo da ação cambial contra o emitente é de 3 anos, não 5.",
+   "C": "Errada. O protesto é facultativo contra o emitente, mas o prazo de 3 anos não havia decorrido ao tempo do protesto.",
+   "D": "Errada. A apresentação em prazo curto e a perda do direito de ação não se aplicam à cobrança contra o emitente; o protesto é facultativo."
+  }
+ },
+ "oab-46-48": {
+  "resumo": "O depósito elisivo da falência abrange o valor total do crédito com correção monetária, juros e honorários.",
+  "fundamento": [
+   "Lei 11.101/2005, art. 98, parágrafo único"
+  ],
+  "alts": {
+   "A": "Errada. O prazo para depositar e contestar é de 10 dias da citação, não 15.",
+   "B": "Certa. Para elidir o pedido de falência, o depósito deve cobrir o valor total do crédito, com correção monetária, juros e honorários advocatícios.",
+   "C": "Errada. O depósito elisivo não suspende o processo por 30 dias nesses termos.",
+   "D": "Errada. O depósito deve ser em dinheiro e o prazo é de 10 dias, não cabendo caução no lugar."
+  }
+ },
+ "oab-46-49": {
+  "resumo": "O sinal não pode ser registrado como marca se reproduz título de estabelecimento de terceiro e puder causar confusão.",
+  "fundamento": [
+   "Lei 9.279/1996, art. 124, V"
+  ],
+  "alts": {
+   "A": "Errada. A lei veda o registro da marca que reproduz título de estabelecimento de terceiro quando há risco de confusão ou associação, mesmo sendo anterior.",
+   "B": "Errada. A proteção ao título de estabelecimento não depende de registro no INPI para impedir o registro da marca confundível.",
+   "C": "Certa. A lei proíbe registrar como marca sinal que reproduza título de estabelecimento de terceiro suscetível de causar confusão ou associação.",
+   "D": "Errada. O impedimento existe, mas a justificativa de prioridade nacional decorrente da inscrição na Junta Comercial está equivocada, pois o registro é local."
+  }
+ },
+ "oab-46-50": {
+  "resumo": "Empresário é quem exerce profissionalmente atividade econômica organizada para produção ou circulação de bens ou serviços.",
+  "fundamento": [
+   "Código Civil, art. 966"
+  ],
+  "alts": {
+   "A": "Errada. A teoria dos atos de comércio foi substituída pela teoria da empresa, e serviços podem ser atividade empresarial.",
+   "B": "Errada. A profissão intelectual não é empresária, salvo se constituir elemento de empresa, conforme o parágrafo único do art. 966.",
+   "C": "Certa. É o conceito legal de empresário.",
+   "D": "Errada. A caracterização não depende da inscrição na Junta, que é requisito de regularidade e não de existência da qualidade de empresário."
+  }
+ },
+ "oab-46-51": {
+  "resumo": "A liquidação do capítulo ilíquido pode ser requerida desde logo, mesmo pendendo apelação, em autos apartados.",
+  "fundamento": [
+   "CPC, art. 509, § 1º"
+  ],
+  "alts": {
+   "A": "Errada. Quando a sentença tem capítulos líquido e ilíquido, a liquidação do ilíquido pode ser promovida em autos apartados mesmo havendo recurso.",
+   "B": "Certa. Pelo CPC, o credor pode promover desde logo a liquidação do capítulo ilíquido em autos apartados, ainda que haja recurso pendente.",
+   "C": "Errada. A liquidação pode ser requerida pelo credor ou pelo devedor, nos termos do art. 509.",
+   "D": "Errada. É vedado discutir de novo a lide ou modificar a sentença na liquidação."
+  }
+ },
+ "oab-46-52": {
+  "resumo": "Se o credor não se opõe ao valor depositado, ainda que menor, a obrigação é tida como satisfeita e o processo se extingue.",
+  "fundamento": [
+   "CPC, art. 526"
+  ],
+  "alts": {
+   "A": "Errada. A multa e os honorários de 10% incidem, em caso de insuficiência, sobre a diferença, e não sobre o total.",
+   "B": "Errada. O credor pode levantar a quantia depositada incontroversa mesmo impugnando a diferença.",
+   "C": "Certa. Pelo art. 526, § 3º, não havendo oposição do exequente ao depósito, o juiz declara satisfeita a obrigação e extingue o processo.",
+   "D": "Errada. O devedor pode, antes de ser intimado, oferecer o pagamento e depositar, nos termos do art. 526."
+  }
+ },
+ "oab-46-53": {
+  "resumo": "Contra decisão de Turma Recursal cabe recurso extraordinário por violação constitucional; não cabe recurso especial.",
+  "fundamento": [
+   "Constituição Federal, art. 102, III",
+   "Súmula 203 do STJ"
+  ],
+  "alts": {
+   "A": "Errada. Cabe recurso extraordinário contra a decisão da Turma Recursal.",
+   "B": "Errada. Não há omissão, contradição, obscuridade ou erro material, então os embargos de declaração não servem para corrigir erro de julgamento.",
+   "C": "Certa. A decisão de Turma Recursal é de última instância, e o recurso extraordinário cabe pela violação à Constituição, já que a matéria foi prequestionada.",
+   "D": "Errada. Não cabe recurso especial contra decisão de Turma Recursal dos Juizados (Súmula 203 do STJ), então não há simultaneidade."
+  }
+ },
+ "oab-46-54": {
+  "resumo": "A parte vencida pode contra-arrazoar e apelar adesivamente, mas a apelação adesiva depende da principal ser conhecida.",
+  "fundamento": [
+   "CPC, art. 997"
+  ],
+  "alts": {
+   "A": "Errada. Os prazos do CPC contam-se em dias úteis, e as contrarrazões têm 15 dias úteis.",
+   "B": "Errada. O recurso adesivo se interpõe no prazo das contrarrazões, e não nos 15 dias seguintes a elas.",
+   "C": "Certa. Betina, parcialmente vencida, pode apresentar contrarrazões e apelação adesiva no mesmo prazo. Se a apelação principal não for admitida, o recurso adesivo também não será conhecido.",
+   "D": "Errada. A apelação admite recurso adesivo, nos termos do art. 997, § 2º."
+  }
+ },
+ "oab-46-55": {
+  "resumo": "Se o réu prestou as contas com a contestação, o juiz deve intimar o autor para se manifestar em 15 dias.",
+  "fundamento": [
+   "CPC, art. 550, §§ 4º e 5º"
+  ],
+  "alts": {
+   "A": "Certa. Prestadas as contas com a contestação, o autor se manifesta em 15 dias, e o procedimento segue.",
+   "B": "Errada. Não se julga o dever de prestar contas antes de ouvir o autor sobre as contas apresentadas.",
+   "C": "Errada. O autor tem interesse em discutir as contas apresentadas, e a defesa não o elimina.",
+   "D": "Errada. A audiência de instrução não é necessária em todos os casos; depende da prova a produzir."
+  }
+ },
+ "oab-46-56": {
+  "resumo": "No abandono da ação coletiva por associação, o Ministério Público ou outro legitimado assume a titularidade.",
+  "fundamento": [
+   "Lei 7.347/1985, art. 5º, § 3º"
+  ],
+  "alts": {
+   "A": "Errada. O Poder Público pode se habilitar como litisconsorte, como admite a lei.",
+   "B": "Certa. Em caso de desistência infundada ou abandono da ação por associação legitimada, o Ministério Público ou outro legitimado assume a titularidade ativa.",
+   "C": "Errada. Em ação civil pública, o abandono não leva à extinção, pois outro legitimado pode assumir.",
+   "D": "Errada. O requisito de pré-constituição há mais de um ano pode ser dispensado pelo juiz se houver manifesto interesse social."
+  }
+ },
+ "oab-46-57": {
+  "resumo": "Houve estupro tentado, que não se confunde com ato consumado, portanto cabe pedir a diminuição de pena da tentativa.",
+  "fundamento": [
+   "Código Penal, art. 14, II, parágrafo único"
+  ],
+  "alts": {
+   "A": "Errada. O estupro é ação penal pública incondicionada, e retratação de representação não se aplica.",
+   "B": "Certa. A conjunção carnal não se consumou por circunstâncias alheias à vontade de Daniel, o que configura tentativa e permite a redução da pena.",
+   "C": "Errada. Não há exercício regular de direito: o casamento não autoriza a coação para a conjunção carnal.",
+   "D": "Errada. O perdão do ofendido não se aplica à ação penal pública incondicionada."
+  }
+ },
+ "oab-46-58": {
+  "resumo": "Hermenegildo desistiu voluntariamente de prosseguir, devendo responder só pelos atos já praticados.",
+  "fundamento": [
+   "Código Penal, art. 15"
+  ],
+  "alts": {
+   "A": "Errada. Arrependimento eficaz exige conduta posterior para impedir o resultado, e aqui houve apenas abandono da execução.",
+   "B": "Errada. Não houve crime impossível: o meio era eficaz tanto que atingiu a vítima.",
+   "C": "Errada. Não houve tentativa, pois o resultado não deixou de ocorrer por circunstâncias alheias à vontade do agente.",
+   "D": "Certa. Ele tinha munição para continuar e desistiu por vontade própria, respondendo apenas pelos atos já praticados (lesão corporal)."
+  }
+ },
+ "oab-46-59": {
+  "resumo": "José e Luciano concorreram como partícipes para o homicídio consumado, pois conheciam o plano e ajudaram.",
+  "fundamento": [
+   "Código Penal, art. 29"
+  ],
+  "alts": {
+   "A": "Certa. Ao conduzir os autores cientes do plano, contribuíram para o crime e respondem como partícipes do homicídio doloso consumado.",
+   "B": "Errada. O plano era de matar Sérgio, apenas simulando assalto, então não há roubo tentado.",
+   "C": "Errada. Não são autores colaterais, pois agiram em conjunto com os executores, e não há autoria mediata.",
+   "D": "Errada. Há concurso de pessoas, pois a contribuição causal de José e Luciano conta, mesmo sem usar armas."
+  }
+ },
+ "oab-46-60": {
+  "resumo": "Quem assume o risco de matar responde por homicídio com dolo eventual.",
+  "fundamento": [
+   "Código Penal, art. 18, I"
+  ],
+  "alts": {
+   "A": "Certa. Paulo previu a morte e assumiu o risco de produzi-la, o que caracteriza dolo eventual.",
+   "B": "Errada. Culpa exige ausência de previsão ou confiança em evitar o resultado, e Paulo assumiu o risco.",
+   "C": "Errada. Houve resultado morte, então o crime é consumado.",
+   "D": "Errada. O preterdolo exige dolo no antecedente e culpa no resultado; aqui o resultado foi assumido."
+  }
+ },
+ "oab-46-61": {
+  "resumo": "O tempo de estudo, inclusive a distância, pode ser computado para remição da pena.",
+  "fundamento": [
+   "Lei de Execução Penal (Lei 7.210/1984), art. 126"
+  ],
+  "alts": {
+   "A": "Errada. A remição por estudo é de 1 dia de pena a cada 12 horas de frequência escolar, não por dia.",
+   "B": "Certa. A LEP admite que o estudo a distância seja computado para remição, desde que certificadas as horas.",
+   "C": "Errada. A falta grave pode revogar até 1/3 do tempo remido, não a totalidade.",
+   "D": "Errada. Detração e remição são institutos diferentes, e a comparação é equivocada."
+  }
+ },
+ "oab-46-62": {
+  "resumo": "As condutas descritas formam crime único de tráfico, por ser tipo misto alternativo.",
+  "fundamento": [
+   "Lei 11.343/2006, art. 33"
+  ],
+  "alts": {
+   "A": "Errada. A venda e o depósito com finalidade de lucro configuram tráfico, e não porte para consumo.",
+   "B": "Errada. Não se aplica continuidade delitiva, pois há crime único.",
+   "C": "Certa. O art. 33 é tipo misto alternativo, e as várias condutas no mesmo contexto configuram crime único.",
+   "D": "Errada. Não há concurso formal, pois as condutas formam um só delito."
+  }
+ },
+ "oab-46-63": {
+  "resumo": "A palavra isolada do colaborador não basta para receber a denúncia, pois exige elementos de corroboração.",
+  "fundamento": [
+   "Lei 12.850/2013, art. 4º, § 16"
+  ],
+  "alts": {
+   "A": "Errada. O prazo da resposta é de 10 dias, mas conta-se da citação de cada réu, e não do último.",
+   "B": "Errada. O prazo é de 10 dias da citação, mas isso não é a conduta mais adequada diante da denúncia fundada só na delação.",
+   "C": "Errada. O delatado não participa da negociação do acordo.",
+   "D": "Certa. A lei veda o recebimento da denúncia com base apenas nas declarações do colaborador, então falta justa causa."
+  }
+ },
+ "oab-46-64": {
+  "resumo": "A condenação por roubo sem aditamento viola o princípio da correlação entre acusação e sentença.",
+  "fundamento": [
+   "CPP, arts. 383 e 384"
+  ],
+  "alts": {
+   "A": "Errada. Ne bis in idem trata de dupla persecução pelo mesmo fato, o que não ocorre.",
+   "B": "Certa. O juiz condenou por fato diverso do narrado sem aditamento, violando a correlação.",
+   "C": "Errada. A prova testemunhal pode fundamentar condenação.",
+   "D": "Errada. O reconhecimento pessoal não é indispensável para a condenação se houver outras provas."
+  }
+ },
+ "oab-46-65": {
+  "resumo": "O advogado tem direito de acesso às diligências já documentadas e sem diligência pendente.",
+  "fundamento": [
+   "Súmula Vinculante 14 do STF",
+   "Lei 8.906/1994, art. 7º, XIV"
+  ],
+  "alts": {
+   "A": "Errada. In dubio pro reo é regra de julgamento, não de acesso.",
+   "B": "Errada. O acesso não é absoluto, e diligências em curso podem ser sigilosas.",
+   "C": "Errada. A publicidade na investigação não é irrestrita.",
+   "D": "Certa. A Súmula Vinculante 14 garante acesso às provas já documentadas, e aqui não havia diligência pendente."
+  }
+ },
+ "oab-46-66": {
+  "resumo": "O direito de queixa é autônomo para cada ofendido, e a decadência de um não afeta o outro.",
+  "fundamento": [
+   "Código de Processo Penal, art. 38"
+  ],
+  "alts": {
+   "A": "Errada. A eventualidade é princípio de defesa que não resolve a questão.",
+   "B": "Certa. Cada vítima tem seu prazo, e a decadência de Carlos não extingue a punibilidade em relação a Robson.",
+   "C": "Errada. A decadência extingue a punibilidade, mas só do ofendido que a deixou fluir.",
+   "D": "Errada. A queixa de Robson não interrompe prazo para Carlos; o fundamento é a autonomia."
+  }
+ },
+ "oab-46-67": {
+  "resumo": "Da rejeição da queixa no Juizado Especial Criminal cabe apelação.",
+  "fundamento": [
+   "Lei 9.099/1995, art. 82"
+  ],
+  "alts": {
+   "A": "Certa. A lei prevê apelação contra a decisão que rejeita a queixa ou denúncia no JECRIM.",
+   "B": "Errada. Recurso inominado é do JEC cível.",
+   "C": "Errada. Carta testemunhável cabe quando se nega seguimento a recurso.",
+   "D": "Errada. O RESE não cabe no procedimento do Juizado."
+  }
+ },
+ "oab-46-68": {
+  "resumo": "Cabe desclassificar para contrabando, com pena menor, e pedir liberdade provisória.",
+  "fundamento": [
+   "Código de Processo Penal, art. 310",
+   "Código Penal, art. 334-A"
+  ],
+  "alts": {
+   "A": "Errada. Não há crime impossível, pois o simulacro é de importação proibida, e a competência é federal.",
+   "B": "Certa. A conduta se amolda a contrabando de produto proibido, e a pena menor permite liberdade provisória.",
+   "C": "Errada. A prisão domiciliar exige requisitos específicos, e a tese não é a principal.",
+   "D": "Errada. Não houve mera tentativa, e o ANPP exige pena mínima inferior a 4 anos."
+  }
+ },
+ "oab-46-69": {
+  "resumo": "Aos 65 anos e 30 anos de atividade, Antônio já tem idade e carência para a aposentadoria por idade.",
+  "fundamento": [
+   "Constituição Federal, art. 201, § 7º, II",
+   "Lei 8.213/1991, art. 25, II"
+  ],
+  "alts": {
+   "A": "Errada. Ele possui carência, pois 30 anos de contribuição superam as 180 contribuições exigidas.",
+   "B": "Certa. O homem tem 65 anos de idade e mais de 15 anos de contribuição, e preenche os requisitos.",
+   "C": "Errada. A aposentadoria por idade independe de 35 anos de contribuição.",
+   "D": "Errada. A idade mínima de 65 anos para homens foi atingida."
+  }
+ },
+ "oab-46-70": {
+  "resumo": "Acidente de trabalho dispensa carência para o auxílio por incapacidade temporária.",
+  "fundamento": [
+   "Lei 8.213/1991, art. 26, II"
+  ],
+  "alts": {
+   "A": "Certa. Nos casos de acidente de qualquer natureza, a carência é dispensada, e o doméstico tem proteção.",
+   "B": "Errada. Não se exige incapacidade mínima de seis meses para reconhecer o acidente.",
+   "C": "Errada. O NTEP é admitido pelo INSS para reconhecer o nexo.",
+   "D": "Errada. Doenças profissionais e do trabalho equiparam-se a acidente."
+  }
+ },
+ "oab-46-71": {
+  "resumo": "Luciana tem direito à equiparação com Paulo, mas não com João, que é readaptado.",
+  "fundamento": [
+   "CLT, art. 461"
+  ],
+  "alts": {
+   "A": "Errada. Para João a diferença é justificada pela readaptação.",
+   "B": "Errada. O sexo não justifica diferença salarial.",
+   "C": "Errada. A diferença de tempo na função só justifica se superior a 2 anos, e aqui foi 1 ano.",
+   "D": "Certa. Paulo e Luciana têm a mesma função e diferença de menos de 2 anos, e João é readaptado, o que afasta a equiparação."
+  }
+ },
+ "oab-46-72": {
+  "resumo": "É permitido ao menor, a partir de 14 anos, trabalhar como aprendiz.",
+  "fundamento": [
+   "Constituição Federal, art. 7º, XXXIII",
+   "CLT, art. 428"
+  ],
+  "alts": {
+   "A": "Errada. O trabalho noturno, das 22 às 5h, é proibido ao menor de 18 anos.",
+   "B": "Errada. Atividade em posto de gasolina é insalubre/perigosa e proibida a menores.",
+   "C": "Errada. Venda de bebida alcoólica é vedada ao menor.",
+   "D": "Certa. A Constituição permite o trabalho a partir de 14 anos na condição de aprendiz."
+  }
+ },
+ "oab-46-73": {
+  "resumo": "As duas cláusulas violam a CLT, pois reduzem o intervalo abaixo de 30 minutos e retiram o adicional noturno.",
+  "fundamento": [
+   "CLT, art. 611-A, III",
+   "CLT, art. 611-B, IX"
+  ],
+  "alts": {
+   "A": "Certa. O intervalo não pode ser inferior a 30 minutos, e a remuneração do noturno deve ser superior à do diurno.",
+   "B": "Errada. A cláusula do noturno é inválida.",
+   "C": "Errada. A cláusula de 20 minutos é inválida.",
+   "D": "Errada. Nem todos os direitos são negociáveis, e esses são limitados."
+  }
+ },
+ "oab-46-74": {
+  "resumo": "Os benefícios descritos não integram a remuneração, segundo a CLT.",
+  "fundamento": [
+   "CLT, art. 458, § 2º"
+  ],
+  "alts": {
+   "A": "Certa. Uniformes, equipamentos, transporte e educação não têm natureza salarial.",
+   "B": "Errada. Não só uniforme.",
+   "C": "Errada. Não apenas educação.",
+   "D": "Errada. O transporte fornecido não é salário, mas não por ser tempo à disposição."
+  }
+ },
+ "oab-46-75": {
+  "resumo": "O empregado pode optar pela reintegração ou pela remuneração em dobro do afastamento.",
+  "fundamento": [
+   "Lei 9.029/1995, art. 4º"
+  ],
+  "alts": {
+   "A": "Errada. A dispensa discriminatória é ilícita.",
+   "B": "Errada. A reintegração é uma opção, mas ele pode escolher a remuneração em dobro.",
+   "C": "Certa. A lei permite optar entre a reintegração com ressarcimento integral ou a remuneração em dobro do período de afastamento.",
+   "D": "Errada. O pagamento é em dobro, e não simples."
+  }
+ },
+ "oab-46-76": {
+  "resumo": "A compensação deve ser arguida em contestação.",
+  "fundamento": [
+   "CLT, art. 767",
+   "Súmula 48 do TST"
+  ],
+  "alts": {
+   "A": "Errada. Não há preclusão, e o pagamento a mais pode ser compensado.",
+   "B": "Errada. Dedução não é o termo e o meio correto é a compensação.",
+   "C": "Certa. A compensação só pode ser arguida na contestação.",
+   "D": "Errada. Quitação não é compensação e não pode ser alegada a qualquer tempo."
+  }
+ },
+ "oab-46-77": {
+  "resumo": "O ônus da prova de ambos os fatos é do empregador.",
+  "fundamento": [
+   "Súmula 460 do TST",
+   "Súmula 461 do TST"
+  ],
+  "alts": {
+   "A": "Errada. O ônus não é do empregado.",
+   "B": "Errada. O FGTS também é ônus do empregador.",
+   "C": "Errada. Inverte a distribuição, pois o vale-transporte também é do empregador.",
+   "D": "Certa. A prova do pagamento do FGTS e da não necessidade do vale-transporte é do empregador."
+  }
+ },
+ "oab-46-78": {
+  "resumo": "Se o recurso principal é intempestivo, o adesivo não é conhecido, e ambos não serão conhecidos.",
+  "fundamento": [
+   "CPC, art. 997, § 2º, III"
+  ],
+  "alts": {
+   "A": "Certa. O recurso adesivo fica subordinado ao principal, e se este não for conhecido, o adesivo também não.",
+   "B": "Errada. O adesivo não é apreciado.",
+   "C": "Errada. O preparo não salva o adesivo.",
+   "D": "Errada. Não há prazo em dobro."
+  }
+ },
+ "oab-46-79": {
+  "resumo": "As custas, em acordo sem convenção, são divididas em partes iguais.",
+  "fundamento": [
+   "CLT, art. 789, § 3º"
+  ],
+  "alts": {
+   "A": "Errada. Nem sempre pelo réu.",
+   "B": "Errada. O sindicato não paga.",
+   "C": "Errada. A situação financeira não define.",
+   "D": "Certa. A CLT prevê custas por partes iguais no acordo se nada foi convencionado."
+  }
+ },
+ "oab-46-80": {
+  "resumo": "A penhora só pode ser feita a partir das 6 horas.",
+  "fundamento": [
+   "CLT, art. 770"
+  ],
+  "alts": {
+   "A": "Errada. A lei prevê horário.",
+   "B": "Certa. A CLT fixa o horário dos atos entre 6h e 20h.",
+   "C": "Errada. O horário é 6h.",
+   "D": "Errada. O domingo só com autorização."
+  }
+ }
+}

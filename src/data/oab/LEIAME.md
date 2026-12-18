@@ -20,3 +20,12 @@ Extraído das provas (caderno Tipo 1; no 45º, Tipo 4) e dos gabaritos definitiv
 - Explicações por alternativa (campo `explicacao`) ainda não existem.
 - Revisão jurídica por amostragem, começando pelos exames lidos por OCR.
 - Confirmar os direitos de uso das questões e a política de reprodução da banca.
+
+## Explicações (explicacoes/exame-NN.json)
+
+Geradas por IA, alternativa por alternativa, usando o gabarito definitivo como verdade. **Ainda não revisadas por advogada.** Prioridade de revisão: questões em que o texto cita lei sem artigo, explicações curtas de alternativas erradas e os casos abaixo.
+
+- 45º Q16 (nacionalidade, gabarito oficial A): o art. 12, §4º, II da CF parece apontar para D. Conferir o gabarito.
+- 42º Q29: alternativa C lida por OCR como "19/1/2025", provavelmente "1º/1/2025". 42º Q68: "sentença de execução" pode ser erro de OCR.
+- 44º Q48 (alt. C), 43º Q70 (alt. C), 47º Q49 e 41º Q65: fundamentação frágil.
+- 46º Q49: Lei 9.279/1996, art. 124, V; 46º Q76/77: Súmulas do TST. Citações não confirmadas.

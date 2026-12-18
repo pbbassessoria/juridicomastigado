@@ -5,6 +5,13 @@ import e44 from "./oab/exame-44.json";
 import e45 from "./oab/exame-45.json";
 import e46 from "./oab/exame-46.json";
 import e47 from "./oab/exame-47.json";
+import expl41 from "./oab/explicacoes/exame-41.json";
+import expl42 from "./oab/explicacoes/exame-42.json";
+import expl43 from "./oab/explicacoes/exame-43.json";
+import expl44 from "./oab/explicacoes/exame-44.json";
+import expl45 from "./oab/explicacoes/exame-45.json";
+import expl46 from "./oab/explicacoes/exame-46.json";
+import expl47 from "./oab/explicacoes/exame-47.json";
 import type { Alternativa, Questao } from "./questoes";
 
 /**
@@ -51,12 +58,17 @@ export function sortearOab(filtro: { disciplina?: string; exame?: number }, quan
   return pool.slice(0, quantas).map(paraQuestao);
 }
 
+type Explicacao = { resumo: string; fundamento: string[]; alts: Record<string, string> };
+const EXPLICACOES = Object.assign({}, expl41, expl42, expl43, expl44, expl45, expl46, expl47) as Record<string, Explicacao>;
+
 function paraQuestao(q: Bruta): Questao {
+  const ex = EXPLICACOES[q.id];
   const letras = ["A", "B", "C", "D"] as const;
   const alternativas: Alternativa[] = letras.map((l) => ({
     letra: l,
     texto: q.alternativas[l],
     correta: l === q.gabarito,
+    explicacao: ex?.alts[l],
   }));
   return {
     id: q.id,
@@ -64,5 +76,7 @@ function paraQuestao(q: Bruta): Questao {
     origem: `${q.exame}º Exame de Ordem · questão ${q.numero}`,
     enunciado: q.enunciado,
     alternativas,
+    resumo: ex?.resumo,
+    fundamento: ex?.fundamento?.length ? ex.fundamento : undefined,
   };
 }

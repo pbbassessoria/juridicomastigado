@@ -46,8 +46,8 @@ export default async function Page() {
         ))}
       </ul>
       <p className="hub-aviso">
-        As explicações alternativa por alternativa estão sendo preparadas. Por enquanto, cada
-        questão mostra o gabarito definitivo da banca. Questões anuladas ficam de fora.
+        O gabarito é o definitivo da banca. As explicações de cada alternativa estão em revisão
+        pela equipe e podem ser ajustadas. Questões anuladas ficam de fora.
       </p>
 
       <h2>Data da sua prova</h2>
